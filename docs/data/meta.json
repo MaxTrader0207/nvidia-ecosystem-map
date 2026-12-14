@@ -1,41 +1,41 @@
 {
- "updated_at": "2026-12-07T15:48:05+08:00",
- "started_at": "2026-12-07T15:48:02+08:00",
+ "updated_at": "2026-12-14T21:50:39+08:00",
+ "started_at": "2026-12-14T21:50:36+08:00",
  "trigger": "schedule",
  "schedule": "每週一 08:07（台北時間）",
- "next_run_at": "2026-12-14T08:07:00+08:00",
+ "next_run_at": "2026-12-21T08:07:00+08:00",
  "curated_at": "2026-11-26",
  "steps": {
   "sec": {
    "label": "SEC 申報／13F",
    "status": "skipped",
    "message": "未設定 SEC_USER_AGENT（SEC 要求含聯絡資訊的 User-Agent），已略過",
-   "at": "2026-12-07T15:48:02+08:00",
+   "at": "2026-12-14T21:50:36+08:00",
    "kept_previous": false,
    "last_ok_at": null
   },
   "market": {
    "label": "持股與權證估值",
    "status": "ok",
-   "message": "8/8 檔取得最新價格；持股估值 $485 億",
-   "at": "2026-12-07T15:48:04+08:00",
-   "secs": 2.1
+   "message": "8/8 檔取得最新價格；持股估值 $488 億",
+   "at": "2026-12-14T21:50:38+08:00",
+   "secs": 1.9
   },
   "news": {
    "label": "新聞追蹤",
    "status": "ok",
-   "message": "80 則新聞，其中 3 則涉及族譜節點",
-   "at": "2026-12-07T15:48:05+08:00",
-   "secs": 1.0
+   "message": "80 則新聞，其中 14 則涉及族譜節點",
+   "at": "2026-12-14T21:50:39+08:00",
+   "secs": 0.9
   },
   "ai": {
    "label": "AI 審核建議（選用）",
    "status": "skipped",
    "message": "未設定 ANTHROPIC_API_KEY，略過（選用功能）",
-   "at": "2026-12-07T15:48:05+08:00",
+   "at": "2026-12-14T21:50:39+08:00",
    "kept_previous": false,
    "last_ok_at": null
   }
  },
- "run_url": "https://github.com/MaxTrader0207/nvidia-ecosystem-map/actions/runs/47774738386"
+ "run_url": "https://github.com/MaxTrader0207/nvidia-ecosystem-map/actions/runs/49301517351"
 }
