@@ -6,129 +6,229 @@
  ],
  "items": [
   {
-   "title": "Zacks Investment Ideas feature highlights: NVIDIA, Broadcom and Vertiv",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPS3hBTmRheDFobFhtWUJ6OVVuZmxxR3Y3d1hVYjcwRGY3TUY4ZWpwdUJTeGJRa3lDSURNV21kakUxUmNHSEZ6NDhydzF3bWF3UlZOd25EWHRwUzhNb1daNVFKUG1qdF9Da2NWZU1Ic3Z6bVdPazh1XzZuQlhJVjFFMEZNZFdrVm9QU1NHTTJ6ZHB5X3RZZUlWelhId2dEZUt6NnlUWXNCS2x3LXZDOTBObkNJdzZRelUwTFhTZ1B6bmZIQzNoSTJ0VmROVlFOYm1KVVQ5Rm43cTFfemZSUzRSRnJfbVRndUU?oc=5",
-   "source": "The Globe and Mail",
-   "published": "2026-12-14T20:54+08:00",
-   "lang": "en",
+   "title": "【即時新聞】輝達(NVDA)高層動盪加劇AI泡沫疑慮，高盛(GS)估明年相關支出上看1.8兆美元！",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU0JnT3hpMk9wM3lNMUNqTlE4NUQwV3I0YUhHaEV3MFU4WkJmYXF2WmJsUnpXa0NFOGczX3prR3hxRUJ2SFoyaFlzWHduRWlEbThqSXkyRi16VkFxamN1X2NIU1VMdjBCUFo1QlNxR2twZzdqd0dxM0VHVGl4RzA0ZmJwbkZaVDIzNUVHTUFkLU0?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-12-28T13:07+08:00",
+   "lang": "zh",
+   "nodes": [
+    "fin_GoldmanSachs"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "《大賣空》原型貝瑞轉買博通！清倉輝達持股、看好客製化AI晶片成下一波贏家",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9XcW5HelA2QUVYd2pQUmJqZFkwUXFPdkF2YXE4QlRabXdtVURQckRwTmNSTUJaM1Z3WWNEUHkxRWVlcDBFTzBRaHBhelZVRTA?oc=5",
+   "source": "鉅亨網",
+   "published": "2026-12-28T09:10+08:00",
+   "lang": "zh",
    "nodes": [
     "broadcom"
    ],
    "is_new": true
   },
   {
-   "title": "Nvidia in spotlight as BofA slashes price target, still defends after turmoil",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZkJWai1FYVgyRDlKQTk3eE4yNWdFVzBEOFhLUlZyVUR0Y19IOXBmWnYwUlFPNG03X09XcGMyMFJyRHN6WWk0ZkV2eDgya0pvajF3WU96M0hrTktqQXVwaWZzNUlJLWpWRk1pMklRTlZYYUVJSFZzYmJzUE1vaWpPS3ZQN1NteG1Yc2szMmNyX2hMdXlUa2Jhc1NxRTF2MnRRSlVtY0g2OUVscGdRUXJ3Y3V5Y3A0bkRYT1JfYW1vMTZLVlFMMkRQMngwbVJzRWlsY2U0NVB3?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-14T20:48+08:00",
+   "title": "輝達布局前沿AI模型收購Hugging Face成關鍵拼圖| 科技",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZOEdyaVhSWDBvOVdSaC15dXdpTWQyQzgxbkZGeTBfN29sOTBZLXp2ZVduUlZNUjg4YkVya2doSUE5eElVbThWVG1EaUszSlJ2YkdURE9VMzJUTWNqQ3c?oc=5",
+   "source": "中央社 CNA",
+   "published": "2026-12-28T08:42+08:00",
+   "lang": "zh",
+   "nodes": [
+    "hf"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "Prediction: $5,000 Invested in Nvidia Will Be Worth This Much by 2030",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRlBxLTZuV1dlcHg5eU9Gb1NIaFhiNl9ZVW5IQkJQMTlCdF94alF0YmhtcXV2Y212ejA4TjIxSmFLMHZkMy1NZXd4eE9DNzBiY1FKMGdBZGZ2UzI3R2Z1b05JOV9LLUdDSkV2WE5oYlRtNjU0Wlc4cWkwYWhpU1k4QUlSTmFxVTc2Nm5MX0xpY1k?oc=5",
+   "source": "Nasdaq",
+   "published": "2026-12-28T04:35+08:00",
    "lang": "en",
    "nodes": [],
    "is_new": true
   },
   {
-   "title": "China's H3C plans $1 billion Nvidia product purchase-credit guarantee, down from $2 billion",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeHU1WEJibHdqcGNTSWFzamQ4SW1Nb3pTSnc4QTczWFdkVEl3Xy1FTGVrUE1GbVprSUpFWk9mMHJteVVJa19RUHlVam5UY2Q2TnU4Qy03U3BtczN3V0w4bTdHWTZVWG9NWDYxeUh0SDlGV2o2ZkNwSlpRb0hXSkRDaTB3NzJCdDVJemN2bl81a29Zc1JiWUMyZU5PcVdUUGJVVW02RkRKb0w5WGRWbTdtLXRtZms5M2FVYnEwTGY3dHpEUkxXN2NLbHl2U3pRR3lK?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-14T20:38+08:00",
-   "lang": "en",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "【即時新聞】輝達(NVDA)示警AI資金風險，那斯達克期指微跌21點，本週聚焦美光財報！",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPN1libkNHQlZKWjU5NmhleDlnZ25Wd19SZXlBaGFiWXM2ZWphNXIyUDJaVDFUNkNtWUhnUl9ZdnlRM0RCMTZpWFBfRkZyS3pIcXQwYUg0cE5Db1BUSE8ycDhSUENWMndZaTViSHJTTEpHRDZnSlpyNjVNTS00dE9vTlN5VkdIU0FRWkJsMGN2T1U?oc=5",
+   "title": "【即時新聞】輝達(NVDA)等AI巨頭爆巨額發債潮！這7家CDS成本飆新高，市場憂慮違約風險加劇",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNemFhTWN5dDJ6N25wNG9BQXlsR3dadFYwTFhENlVMc0tfeVJDUXJXcGFyR19Rdm5YQkExcWxQR0N4RXpHYjBJR3Jpb1pNT05XMGVYZkJMUHVDQUZHd0NGRUVwT3R4cnJGVDNyVTduTVlqaEdXa2FTVDBEMGV2Wm02N2ExNFZWdGZrYVdLX0F5NXA?oc=5",
    "source": "CMoney投資網誌",
-   "published": "2026-12-14T20:29+08:00",
+   "published": "2026-12-28T03:07+08:00",
    "lang": "zh",
    "nodes": [],
    "is_new": true
   },
   {
-   "title": "The Zacks Analyst Blog Highlights NVIDIA",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVlRIUWFKbE9FdXUtZGxTWE5UT3pZVkxBUDQ3b01hX04zN1k4cm9Oc0RfSWh5UzFBMGdrNFF4NnRnNEV4bVY1dTk2djBpTVcxdm1OTkxuNWV3cVRvZUFrdTNDeGtxMkk1Y0doRkZVSFZvWWdwVHBhckZaS3hOREQ5Yzl6Y0lhNzJnRkVpMFBGOS1FOVdUc2ZVZW80TGF1aGZVTzNnWDRoVS1Eckl6Z3ZtY0J6cmhqdGY1YTRCem9PbjZUcVk?oc=5",
-   "source": "The Globe and Mail",
-   "published": "2026-12-14T20:22+08:00",
-   "lang": "en",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "Here’s how much the Nvidia scandal cost N.J.’s $86.6B public pension fund — and what it means",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOFJjS1NIYUdxVXoyel93UUVldjlQbTkwVExOMEpSMDUzdDJxNDFqcUllRXVSVzlFWlZhd2FvdW5oQ2RWdHJaWjZrNy1GZ29JekNXcEVzaDNxWHpPMzNFUlR4SzhQTjNqRWpDT0xvQjZGRktweDJ1UnUwSXRiSFNGdnlMT0Rva0FIUi1YTFMwY3V2anB6czFzUU9BbklJeGF6RG5VRWotbnh6dnN0dnpJM0g1SVpDcFByaXRab0tJcGE3LWlr?oc=5",
-   "source": "NJ.com",
-   "published": "2026-12-14T20:04+08:00",
-   "lang": "en",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "China's H3C plans US$1 bil Nvidia product purchase-credit guarantee, down from US$2 bil",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85M05xNWJtRGw5dS1vbmlPSFN2anBLcTNobGthQlpSaUU5ZnRvTl9TVm9lZlM0ejM5ZGFVdEMwOFU0VXJPdElqUmY5bC0xSVpQ?oc=5",
-   "source": "The Edge Malaysia",
-   "published": "2026-12-14T19:54+08:00",
-   "lang": "en",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "Is Nvidia Stock a Once-in-a-Decade Buying Opportunity Heading Into 2027?",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaDI1UWtaVlZqVy1aaXJKbmhFaEhPdmJUNGtfdHVLaEZRMzk4WFJCampldHQ3cU5EZlFQRWw3RDVfU09kUkF1cWM4WW5LUTlUUnhsLXpBUU1Nbk1mVE1ObjZlN0lvRTFvNGlVUEVubjBISk1pUjlIVGszZ3BzRHIxTmNMQnFTQ0ZxOUJud0xBY2dWRnY0cFNIVTQ5WXFBMDFhZkNaWG9qRE5ybjFYUWlKSXB3WHI?oc=5",
-   "source": "The Motley Fool",
-   "published": "2026-12-14T18:41+08:00",
-   "lang": "en",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "Nvidia Partner H3C Group to Cut Vendor Credit Guarantee to $1 Billion",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMkJpU3lkNVRUU2E2LVExaTl3Q1RlWmJXWVltR2lFdVZmeEh1bFRObGhOTXRud0hkN0ZiLU1hZzV0d3JlalBXSTdpd0ZuczcxUjFHckZPVXBFX1ZlYjRRN3ZHSGVOaG9UaS03SklfSnNsX29WOTY0enBRaENvX0FrTk93amZEd3ZWMFI0eDBsTV9kUnlUS3BZWlQ1VnltVnFha3ZBZDNLdTlSNmJNZnpuUmZmaGdTby16Q3pDbzRR?oc=5",
-   "source": "www.marketscreener.com",
-   "published": "2026-12-14T18:35+08:00",
-   "lang": "en",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "輝達合作夥伴H3C Group將供應商信貸擔保削減至10億美元美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVlFSNnk5eHFCOE1wSjRXblZEeGtKVlZaYm9RVDVCcGF6R09mTzhiNFdCS0FLYTQxU0h4QWtVdlBZZlkzYmxodkx0ckhhMWp3Z3ZibEFBMHJpOFl1aXlHT0RsLVU3MXg4TmF2LThVTWZGLWd3cmJzaG1fVm00Zm41ZS04WTAydGUySzhz?oc=5",
-   "source": "AAstocks",
-   "published": "2026-12-14T18:33+08:00",
-   "lang": "zh",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "輝達合作夥伴H3C Group將供應商信貸擔保削減至10億美元財經新聞Financial News",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQblZZMmtnd0M4NDZXQ1NZa3RMOTM0VnJJTWxnWUg5c25lc0o3UWVVNEJQOGwwSDNBODg2d2U1T3BuTDR1UW1PRVlLNmpMQ2dVLVJNQ2dzQ2JIV1FEaG1vbE1NYndib3ItR1FVRjNKNUpNUHM2NDEtMlpDVEVwLUEzdUJxMWRrUQ?oc=5",
-   "source": "AAstocks",
-   "published": "2026-12-14T18:33+08:00",
-   "lang": "zh",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "虧掉1個義大利！輝達市值蒸發2.8兆美元 外資喊話自砍財測築底",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4tZ1IyNTVEdWUweFNibXNNcnFGQnBTeGpPaWFLc2c3c19GZ3MtazZWY0lXLWxHQjZlbGtreF8wTEZOZUNJM0NfZ3h0UQ?oc=5",
+   "title": "輝達若1事重演 股價竟恐崩到62美元",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1vM0Yzb3hqaW03cnFlN2VZN09RaEtVeEhrWXZJQ1ZOYUcydUk1Vk14MjF4MFRSRjFjWFF2alFlS0RkSUYyejNtWnZlRQ?oc=5",
    "source": "三立新聞",
-   "published": "2026-12-14T17:38+08:00",
+   "published": "2026-12-28T02:17+08:00",
    "lang": "zh",
    "nodes": [],
    "is_new": true
   },
   {
-   "title": "去年就已先降輝達持股！統一投信董永寬看AI下一波戰場：太空、衛星、機器人",
-   "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNTzVzRklsOVgzYTQycDJ4V2ZGRmNiOHAzenVkcFh6Z1BJUDQwTTJVcGxONnRHcnVWbmYtd000NjQ3ZU4yN3U1OEtnNVBYOEJDaExkXzBvV0pzVkxRNFVzZm5mdUVZcm1GQmt0S1FqbDJLbEdJUjRzSnlUai1jQ1lkVjc2Q0xmMWJGb0pacThMSENnR1RqZGtVenQ2eGNHbFRfOGpKVUtNdG5mbFhMUHJNUlVqSkh3YmJNcE1CN2NpLW9SUTBfZmV4SDk2ZW91SjdLR0tFZlUyQzFRUHJxSVhXNkRkRGJXazg3VEtkTDd2d2pOWE9ScE1uTDNmMkxHRzhNSm1WX0FtdXNieUJ6N2oyYUowdEpxSkRxNkRiY2UzUVpKZGV1cHNCbDZNcFVvREhhcTd4ZDJMU0haWlpGamZFMGpFa3pPNU80ODRGRVdVeWR5ZW5uUjd6b09rdWlIcnBuZEV2Qzk0LXkyVFQxVTVz?oc=5",
-   "source": "Yahoo新聞",
-   "published": "2026-12-14T16:32+08:00",
-   "lang": "zh",
+   "title": "Here's How Much Nvidia Stock You Need Today to Have $100,000 by Year-End 2027, According to Wall Street",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcTBydDFtcEhweHlleC01VzZXTUlYVndyZnV0cmoyYnVPNEprVHIyVGh4RzZDQlRHUVYzcUhqZE56d3BnUktRRC11NmcxOUwxeHh0UHZSYW9aZHJOQ0JvVHJoUWpLdENPOG5fVENDQ1BaNFpIOGZKZjl0WFBrOTVNLTlRWHFfMGtKYy0tTVh3VDhTM0ZMektqQml3TG9TT1JnWWxVYjY5bnN6dzF4UjdTWWo1cHJWdEMxeU5ZcEwtOTdsSGZ5allPZmRfcHhFOXJsZlBLYmlEUlI1OXZWaVlCNQ?oc=5",
+   "source": "The Motley Fool",
+   "published": "2026-12-28T00:28+08:00",
+   "lang": "en",
    "nodes": [],
    "is_new": true
   },
   {
-   "title": "輝達(NVDA)大客戶OpenAI傳單季虧損109億美元，買晶片的錢還撐得住嗎？-下午先生",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01Tk9vUUw3aFc4MHp1LTRwYjlPeTdqTDhFcFN1UFRyWVJLRWhBTnRvNFo3U2tvSEJoYXVheVk4ejZabVFpWHp0VE9uYXNhUnNCMnVRaEhwcS1pdTRORWpTYzFwaExiaHdfZnhwT2k1NXdncU54RXhadXQ1TQ?oc=5",
+   "title": "【即時新聞】輝達(NVDA)面臨晶片禁令考驗！道瓊單週大漲近2%，資金轉向非科技股卡位",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM3dhWWxMMHpBLVp6OG9sNy1HZk1EQ3p2Ny10bWFIQ3RXa2VmV2RDS1JXc1prR05SS2R3d005UzVDMTlMMkJ3UEZOdXZVNHFMaVd1S0UzYm1hZ0tmeFlhdkRLXzUxaWRvVk1rcURRXzVNd2VzUWdiV2xUYU5ObExpeU1LQXhmbUd4Z3ZUdXhmN1k?oc=5",
    "source": "CMoney投資網誌",
-   "published": "2026-12-14T16:32+08:00",
+   "published": "2026-12-28T00:16+08:00",
+   "lang": "zh",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "Prediction: A $25,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSnhwTUkycmpTblZLMzdreXd2ZDFzbUlmRm5ndWhVMk83OEdJenN5V1BXRVhhUDhkXzJpcXQ2YjhZZDZnUzJobWFESTg5TjBPTWtzMnJmMmpfbFRWd2xudVhTcnNqaHhNUktpSDNnZkk4Z3hYUklLc1ExbTh0SnNUT055M1JLbXFPSTlMYVhDU1lGbTd0SGhhTGdFdERYSVhsZ180WkRB?oc=5",
+   "source": "Nasdaq",
+   "published": "2026-12-27T20:41+08:00",
+   "lang": "en",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdGRwTy1xNHZUWXFTUGFxZTR1aTlXY284b0R4TnpUdWdWbG5wdkdubm5JTU5ONzgxZ3FER1A2aHFWQVdDWHdLWFc4cWlRQ0dIMUtrWWIyZkw4enlkaGhYd3o3ajZMeU5WVHpFOUpWM3ZDbzdWS1ZGTktWTTJzUVNBSHc0MEh5Sm9QY3UtZWhMT0EzVUhRV0c3TUx2c2tPNklMQ2lkQ2ZrSHQ3TE0?oc=5",
+   "source": "Nasdaq",
+   "published": "2026-12-27T19:01+08:00",
+   "lang": "en",
+   "nodes": [
+    "anthropic"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "The Last Time Nvidia Was This Far Below Its High, It Took 6 Months to Recover. Here's What That Could Mean for 2027.",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQYnRLSGtFVmhYa3A3a09vVzYtLUVoX3ZCV0FmMHBHZUtHdkZPU2VXMlhIZ21SRkI1U1U4clVSb3lGSS1KYTl1MWpBMlA1OTdxZ2QydXdUM2xOY01WZ0xGcUFISFhaS1pnSUZINEpXWjdHSkdURWIyd19LeWNORzNWbDd6ektQMVhfdndSSjVSN2ZleEpQejhQdERWdTFRd0FndGVpcFpxNlh2NXRpelBLTGJTRmFOYVRfTUc3VHZkQVlzN0NfZ3hQWlg2di13ZlNFdkVOa2oyYTl2X1dzSXpoejV6aFlzWUV5M1RPcg?oc=5",
+   "source": "The Motley Fool",
+   "published": "2026-12-27T15:09+08:00",
+   "lang": "en",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "輝達2027年還能漲？外媒看好2大成長動能 股價有望再衝65%",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5oZWpNeWREeERyTTR2bGUxRXhkQVlxam9vUEoyRVMtNkd2UGV6UERhWlRwNXBnUXdHNkpPSjFlY1N1b2xaZkxlUlljbUNQVEU?oc=5",
+   "source": "TVBS新聞",
+   "published": "2026-12-27T13:13+08:00",
+   "lang": "zh",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "Cramer Sold Over 30% of Nvidia Stake, Picks SpaceX Instead",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUlJueGVUTmZmejIwTFVrZVR3WXZEMWVTNDFQUUtLVmV1T3Q2ZFV3QkZPM3d0RVJMZnN5ZE53ZGdIX0Zta05zMHo4WVMycjZPTkRaVWQwZFdsX2dILUdWc0tvam8za3o0OUlraEZkd2hKc1RuXzNCQ2Y5MkJWUnpCUlZ5Tm9RU3lqU1YzS0ZYQWhESGVJcG84LVpzNHM4UQ?oc=5",
+   "source": "Seoul Economic Daily",
+   "published": "2026-12-27T13:06+08:00",
+   "lang": "en",
+   "nodes": [
+    "spacex"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "Nvidia CEO Pay Fell 27 Percent as Grant Values Dropped",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbFZpcHdSZEQycG0zZF9lYnJOTHhPR1lZckYxbzhYYW9seTVlQkFFSnJMd0lTVEdvSTZUaC1oLWFHX2tBZkNnTTMycFJYTWRuTHNMR29MR2Zrb0JuNlQ0TjdSU21zVml6emhCQTZtdG15bU9OZ0FHb3dXZEdwZy1YQk5oa1gwTTE4MnI0MFBGVEo?oc=5",
+   "source": "CEOWORLD magazine",
+   "published": "2026-12-27T12:23+08:00",
+   "lang": "en",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "輝達是2027年半導體黑馬？外媒揭2看好理由 股價還有65%上漲空間 | 國際要聞 | 全球",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oYTF1b0hxOWl1djc2YUJTdTlIMDlYYm1BZ0otR3h3bHFFWC1PMGNuVWJjU0dEcElPNDU3WjE2TmR1U1dQM2lZNEN3QzU?oc=5",
+   "source": "NOWnews今日新聞",
+   "published": "2026-12-27T10:56+08:00",
+   "lang": "zh",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "美國晶片封鎖反而不用怕？外媒點出輝達2027年「逆襲2大理由」",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wYjNhUnM5aEVjX3BodEVsM0RVb29RZmdGcktZck1oSHpTU3NrR2M0TlBySkk2c0NxSEFSQ0p6dl9nLVdiOGZjTHgwcHBJZ3ZRRjQ0NmxOX05BTkpWNVQ00gFkQVVfeXFMTlB0QkhWNWhZNHZDaE1FWVBrTV81R3ZqNU9pTGNIMml3eGZJOEJMUzV6Nm5PcXpjS3ZyWDZhWGxLQnlSTGZ5R0EtbUpZRXlnTnhGTUxROVk4NEVIWDJfd1gwWmRMaA?oc=5",
+   "source": "自由財經",
+   "published": "2026-12-27T10:06+08:00",
+   "lang": "zh",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa3huQVVReEZQR3g0dkZOTDNjdzRlMXNNeFdLN3ZUcGxyLTBlMnpIQk9zMHBCNnRYLURVZHlrbkVNRlpDUzRxTVo5SWxXYW5jbWYxUUJMZ1ZLaXMtNXpQMkxEcXZxTndYS1FZT2JyVTI4dVkwb0dmekx4TlpMXzU5eFpzUXZlQk55STlWN3NJdFhmTTBRVGNfZ1UyZHh3M3RWM0RFV0dGZlhnVm9Ua19N?oc=5",
+   "source": "Nasdaq",
+   "published": "2026-12-27T08:05+08:00",
+   "lang": "en",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "Michael Burry Sold His Nvidia Stake Within a Week, and He’s Building a New Position in This AI Chip Stock Instead",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZVVLMDg1bHJSeHZvM1BQa0h6Y1B4cDFDaExtNk1pZUtKTnlPNVllMmNhcEVkMUstMk1yR3JhcGs2WVpETTJGSTgwaVFUOFBkWlBFVzdKUkNVbFhnNG9aZ0ticWNOQ2tSU0FSYmRGQW14RzJnVzJnQktORmxZdHY1X3JzQWJ5aDI3YTliUDVGX0VBem5KVDM1VEJkdzI0TFlnd19ELVQ0SHZSeW9EeE02MzhVd2NEUW96?oc=5",
+   "source": "Nasdaq",
+   "published": "2026-12-27T04:50+08:00",
+   "lang": "en",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "黃仁勳承諾新年1事 輝達股價有救了？",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hR3NkQzBFSmIyQk5Zd3VkaVlfODNXRlpKbTN3NWxOenRUVk0waGREVGREcUZ5MUMzUzFHUjlNc2ExQUdCYl95b2Y2NA?oc=5",
+   "source": "三立新聞",
+   "published": "2026-12-27T03:16+08:00",
+   "lang": "zh",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "Prediction: A $3,000 Investment in Nvidia Made Today Will Be Worth This Much 12 Months From Now",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcGxVbHkyM3laYWZ0RkpwVW1FUjNBQ25GcURSdDZGOEk0aWhjc0dSTWZRSl9CU2I3TEV1NGpvMmZfRlZwTXFrR1k2Y3VwVmpITkoyY2FmdTVXdm45Qmp1N0ItbF85NTZXVV9DRFJGT2p0R2tVcWRFaEd3Mm5QeVRFTG9HeGE3NVpOUmZ4VjlKSkloNVFOcVJQX25IVHRtUzhnbktnd1RWOFNmcldMWXc?oc=5",
+   "source": "Nasdaq",
+   "published": "2026-12-27T01:21+08:00",
+   "lang": "en",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "Meet President Donald Trump's 3 Largest Stock Holdings",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2hmQ1IwY1d0UUZGWVlUbEoya2VkcXRfWnB0cmFZdG42V3JHMGRJeVc5bXBlYTBHaVBOQUxhZVJqcUczSThvR3NDQmVBWTE3STV1QlJ2TllBQmJ1dExRTm5BVjB4Y096Y1FMWTNhcWhVT2tGTXg3SGVsQmJvOURIOTFHS3RQbmhTMHk4N0lZblBicDQ5WWNoSkRrTQ?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-27T00:26+08:00",
+   "lang": "en",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "Linked to Nvidia’s Top Job, Arm’s CEO Is Now Up for a $273 Million Package",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOajQtbEFjbXZRSHFvVDNLTHhjVXpZRV9nUDFXb3REZHlRVUM4Q2I4TDZOOVRKQlJaYWI0WDlPTjlHWm5oVWxleUNFSDItM0Y5VW9BUUVyeDZoajItc3g0ckZRSnFNaFcySHdVWTUzenBDaDZXQ3RtaThycGJEQllVcndHTG5NR3ptTXhFeExEVWhJb0dpZzZDVzd6NlQ1QUdfR2RrQ3FvdjJYTDNmMVBhZTZ0UlM?oc=5",
+   "source": "24/7 Wall St.",
+   "published": "2026-12-26T23:57+08:00",
+   "lang": "en",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "【即時新聞】川普政府狂掃41家美企！鎖定Intel(INTC)與輝達(NVDA)等半導體國家隊",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbmd0MGZhYXFPMms0dWVCekZqMENjZlMycXd0UmM0UGNqckN0azhSSUpxRUVHNlFFZGExWVBHQmtxMnZ6cW1xMWlPWWUydDZvbEw3c3RtVlVCd2V3VWQ5ajRTa19XRUJXc3F6b09FbGtzSzZXNnhSTmN1TlNHNmNzZnZPcDZqWVI3cFl5UTJlWVQ?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-12-26T23:08+08:00",
+   "lang": "zh",
+   "nodes": [
+    "intel"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "輝達市占率恐降至50%、OpenAI將換帥？矽谷投資人預測2027年AI 20大趨勢",
+   "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxNdXhSc05xZm53MkJKZndudEF0UkF4NHJxckwzSW5OSmt5R3VHc2tPa2xKRHhGTGZZTjQxdGRxVW4ybFZBSEU5cU1EM25GYlQ1UzJMcWc2WWNGWjFJTE5LSEdJUklvSVlKWFpTanRhOGs3MjFnWXBSVGY3SkhpdUFZcnRsRjIxMlJCbm9NS1pFa3VzczExamN0eEYtQVlGdm9rVGlGSXBqRHhTdVFKT0VVVVlzQ2tuc0ZUMkswZmxESWZQRDYxZDZoTFlpMGY4a2REU05VblBGVG1mNzdjWWFGQzgtOGU4Y2RCc0lEVTRBNFk2QXlQQ25PcERrMTlLOE91T0RsRlZvLW4wTVUtb2kwLXJKdkxjel91N0hfSDU1cGM0WUJsWjJjSkl1OXcwd2lUdFRBYmJVNFJ0NkxRMzFzT0lZanhMeTJyeHlXZkhZSFRPclBZM29HZTZVc3JodnZ6ZVJ1UmF3enVsLWl6bGhBdU00aUdUazhxVDVoNg?oc=5",
+   "source": "Yahoo股市",
+   "published": "2026-12-26T21:10+08:00",
    "lang": "zh",
    "nodes": [
     "openai"
@@ -136,628 +236,545 @@
    "is_new": true
   },
   {
-   "title": "H3C, Nvidia's partner in China, halves the maximum credit guarantee for Nvidia chip purchases by its subsidiaries to $1 billion, according to the Financial Times",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSmxsaDFqMjlBWmxSS29yRTQ3cmFOUXJuTkkyMjkycWxRQWVlbXlTQWFqbERRMXowNm9Ib1o2ekxDQWw0V1ROUXFIMmh5b2pMRHA5QTRkVzdtTHNEXzlQaldhZDhMc0RJbnJELVJJRGM0ZWtNR1c5bXQtdVdjTzd6MnFUWV9xVUNjZnhSVGJQVFdMMXB0c2hYTEo3Y3lKN3hiTXpSV1BDYVEtc2phTUN6bmNGeDl3RzhnQ3VMZXE2U0FwNUxTZ0VZc1h1RjdhRkZIQmUzRkl6UnJEZVZyaDMzWnZCYnhVUQ?oc=5",
-   "source": "marketscreener.com",
-   "published": "2026-12-14T16:23+08:00",
+   "title": "Nvidia Poured $70 Billion Into AI Ecosystem This Year; Investment Pace Seen Slowing Next Year",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82STNva1NUdWdsaTBDamVYNmxLMnFXRmZDdFc5M2hnM21vSFV2ZEtZME54ejl2WWRaVmlTTzIybnY1SjZ3R2xkeTZnbTBlc1E1WTNYN3Bab3Nldl9BTGZkc2FiSG50U1RabTNCOC1mdUNabXdsM1E?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-26T16:35+08:00",
    "lang": "en",
    "nodes": [],
    "is_new": true
   },
   {
-   "title": "輝達市值蒸發1個義大利！法人喊話黃仁勳　砍財測救晶片股",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFZDBZZ18tMXBoNjZZWDhoUk1OU2tMREQ4MmRfUF8zS2lDbWlmLXhQZThydmhRVWplOV9falVoSy1MeS1oYVZjeURleThjTy1jX1HSAVBBVV95cUxNWGVPdFYwdkZHcjRGeG50bHNVNVVsWWN4TllzZ2lROF95cTlUTzVmcGpJeXIxTVRwd01Wd3QxRlQxd2YyTnd6Y2hnNlRRNmNveA?oc=5",
-   "source": "ETtoday財經雲",
-   "published": "2026-12-14T15:50+08:00",
+   "title": "Nvidia今年對AI生態系投入700億美元，明年投資步調料放緩",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1NSG4tbk5ENWNGT25oQ1BRQUVCREt6Ql9mMjVmNWRuX0VzbEdQVk1ZYVJvd2lIaTMtSW1uUFhLQmlacWdZZElvRkh1XzRjVEIxaHNfY0NueTlVRHBBN3R4OFowZkdTZGF5dS1SaS1Fa215aHRuN2NyNlN3?oc=5",
+   "source": "BigGo 財經",
+   "published": "2026-12-26T16:35+08:00",
    "lang": "zh",
    "nodes": [],
    "is_new": true
   },
   {
-   "title": "How the EU benefits from NVIDIA’s acquisition of Hugging Face",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTERCUV9pU25iX0lqc2Q2VzdmRlhOQ1pTc1FuQW9mbUFrdUo5X25HTlVHQkh5cDd1eW4tVGh1VmFyZk1WeXo3QmhIS08yRHBlTTBNV2RXMGxSellWaVB6M2Q0ZEFuZ1NkanJFMjNpaVFaRXlrb1JUc0JKWnd1UkNsZE5nN0R5VGtIbUhrV0JYSEw0MjczMFptV0FvVmhyZkZQRi1kSEFaN0xQWW5FZ3VUeTF3?oc=5",
-   "source": "EU Reporter",
-   "published": "2026-12-14T15:28+08:00",
-   "lang": "en",
+   "title": "輝達、甲骨文、OpenAI如赤壁戰船綁在一起，還是共享AI榮景？",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IMXYzZjN5Zmp4YUMxTVk1NVFWVDE3WmlxbW5fY040RVNCR1Z1eEllVXU0UW9jYXBwTUo0X2QtUDdVU3N6UjFmRHNRNXN3a2s4VGpjUjRGMFYyQQ?oc=5",
+   "source": "信傳媒",
+   "published": "2026-12-26T11:00+08:00",
+   "lang": "zh",
    "nodes": [
-    "hf"
+    "openai",
+    "oracle"
    ],
    "is_new": true
   },
   {
-   "title": "【即時新聞】輝達(NVDA)市值蒸發2.8兆美元！AI晶片巨頭面臨聽證會嚴峻考驗",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWkRuR2N6RXo4bk0zU2Rwak9qQmtSRE1mV1lKNlhiZ2hueHBZekRIeDdzaGNyVDVPNm0zdGtadEIwdkhDWTctTy0tTXdqZFkzTVFRQkc4c1RXaWpVMnBCcUU0QTdPa2Z0ZkJ4X1dfa1JNUEtGaXZiak40eWN6UU4tTlQ4OTZVMkVnbkZkQ1BzQUk?oc=5",
-   "source": "CMoney投資網誌",
-   "published": "2026-12-14T14:26+08:00",
+   "title": "方舟ARKK大砍輝達持股近五成，砸近2千萬美元加碼台積電ADR",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rYnN4MFpMd1hjbWhnb0V3RVBrRnpXbzBxVzhRUkJnTWRucXZ3b193OEZnY3Ewc1ZkN1NhOHFpTk5iY1VTV3VCWlctOFk5Vi1Yd1NTVGpzUEt6YWtmblhNcGdR?oc=5",
+   "source": "鏈新聞 ABMedia",
+   "published": "2026-12-26T10:21+08:00",
    "lang": "zh",
    "nodes": [],
    "is_new": true
   },
   {
-   "title": "Did The Market Read Nvidia Stock Right?",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTGF4aW01OEZYTUdxRHJTZjdRV2xCcEE4Rk9lU0RxWm9zelJJcmlPaFRlelJ4Tzc1RVdTUUVueWxfQ09CSkRkRDh4eDUzZjNXSzNOcjBGTTJBSEJGRk9GMlR5dGpQMUFOMzNGb1RIb19YT2ppNGF0Q3B2SHlKa09Sa0N2SFNicTZ6S004Y0R2T1JldjRSM0x0blpDdVVQNTRP?oc=5",
-   "source": "Trefis",
-   "published": "2026-12-14T14:12+08:00",
-   "lang": "en",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "【即時新聞】輝達(NVDA)等AI巨頭市值流失4.8兆美元，美國銀行示警投資環境轉向國家優先",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMzBRakU4eHVxZUZKckZWd2NxaW41aTJBX09BZDhVakdXdjMzUVJfdktmRU5GVTZLNUw5TWxXTkFtNktLSWZvVDM1TUpQWG5PNHRQSk5jeDJVYjVzRGNwVGM1cGRIbkVubGZaSkRmVTFFeHFhdVVfTG1kdEdSVE1Ka0FaelRNUXhseDR0NzA4T3U?oc=5",
-   "source": "CMoney投資網誌",
-   "published": "2026-12-14T12:27+08:00",
+   "title": "「女股神」AI持股大洗牌！砸近2,000萬美元加碼台積電 輝達持股近腰斬 | Newtalk",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16YlEteHB0Z2lWcVlHcEg0MTRxeU9jbHh3RTZLdHNDQS1DLVJtdGFSajZHQ2VEOE1kb0FaMlcwM3VadXJJRWJYY244QlQ4c0ZRX0gtYXV4VHRBOF84dnlMMzdPVUdxczdINEs0Z2RWbm5aWTlDN2pYbWxBbHpjTXc?oc=5",
+   "source": "LINE TODAY",
+   "published": "2026-12-26T09:37+08:00",
    "lang": "zh",
    "nodes": [],
    "is_new": true
   },
   {
-   "title": "【即時新聞】輝達(NVDA)股價單月重挫26%，為何AI熱潮下華爾街更看好博通(AVGO)的爆發力！",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYm1IdUdlMWU1cWVvUnFvT0Q0bXA2dmVLOWxFN3hoaFlYVm92Z2twc0s0bUpoaE1RRmZUZ045cjJDSTJ3OV9pczhZWDQybTlwR0ctNFhmclJtSm1WRkxhVnZXWk5OeEQ3RUpGTTl1MTNjWUdONUZwZ3R3ZGQ1WXdzb2RxTlh5VjRVVzR5ZUdlbkc?oc=5",
-   "source": "CMoney投資網誌",
-   "published": "2026-12-14T12:01+08:00",
-   "lang": "zh",
-   "nodes": [
-    "broadcom"
-   ],
-   "is_new": true
-  },
-  {
-   "title": "【即時新聞】輝達(NVDA)觸及2026年低點重挫8%，聯準會升息與AI監管風險引爆拋售潮！",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPckctT1EzVkc1NEIwU3hNQmNvQ1R5Q1JYVEg3d1JKdWJwSWVwRmRad1c1LTJ6VXdpZGw4Rk1PN0lNSEx0TTN4Wnk1cFBHbm9iMWxhQTVsRTB2aWtIcjRhaEFQNUtmMHo3QkdNRGF0Skg4ZF9rcjdVbXdKdUVXcGV6UEtQWEhwUE1DT1U1Mlg0Zi0?oc=5",
-   "source": "CMoney投資網誌",
-   "published": "2026-12-14T12:00+08:00",
-   "lang": "zh",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "【即時新聞】AI晶片走私案延燒！輝達(NVDA)涉案前高管遭奪權後竟向黃仁勳求職",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPakdlSTdaT0w4anFpM2c4VEJpazMzSEtsalVwX3hWM1BIZ29GaThVOGtHeC1Nby0xX2hycGlDMnByLXotUE9Jc0FpV3RmMWJQZHpsMTJPZXVwV2xYT1hxcXlLakx2eHRDaHVTN0VTNXl3a0h5TXNOZkRXQl9nYU52WkRkUk5CV1F6d1drdHBxdnQ?oc=5",
-   "source": "CMoney投資網誌",
-   "published": "2026-12-14T11:59+08:00",
-   "lang": "zh",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "【即時新聞】輝達(NVDA)AI投資上看1兆美元，彭博揭2027年美股八大風險與泡沫隱憂！",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ2U1OEtGb1BrMWE2WWZkT3JKSzU5MXp3YVhFQXYzMDhKS19UZDBNVVA1N1BSdV9NX1BGc3ZMMnNvLWhtYTI4WEduVFpac2tVV0JkRDlybm1FZ3FOVE5TYW1YMHE2LTB0SUdMSmhSc2RVaEplVEdJYXhVOERaVElkQ3YxMlJva3VpSHIwWncyclA?oc=5",
-   "source": "CMoney投資網誌",
-   "published": "2026-12-14T11:57+08:00",
-   "lang": "zh",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "NVIDIA 改成租而不賣，台灣伺服器供應鏈要擔心嗎？-韭菜叔叔",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbi1hczRRN2Y4bjJZN1R4RGVYWWt3bVF3WVZpZDFmOFFkbno5aWNZUVlUcnhJcFlpQkFVY25MVjFkdDZKOVBwTlBRSFAxSUJQeGhMcDNvYngtRVBMeDVyaERobTdqOXBVOFE4T2tLaG9xNGI5YzRTYzR1ZUhfR3A4N25naw?oc=5",
-   "source": "CMoney投資網誌",
-   "published": "2026-12-14T10:04+08:00",
-   "lang": "zh",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "【個股實戰】輝達喊投資10億美元，景碩仍跌破年線！留意「關鍵出場訊號」躲過腰斬驚魂記-起漲K線",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOM0tSNjcwVWd3Z0R5MDQ5YjFyYm1zYkhZNEJmUXVCNUxsTzFTY2pBVGNYamtlTEM0MEZqY2x6czNTOUV6dTduNXlaTi1hV3dMaVF5blF4TnZmNnI5NmZlT1pqa2JaV2R4YUFoeFZGd3h6OHBWcVIwUUthU2NtSGR1ZnpyMjY?oc=5",
-   "source": "CMoney投資網誌",
-   "published": "2026-12-14T09:22+08:00",
-   "lang": "zh",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "This Is What Nvidia Stock Is Really Worth, Says Investment Group",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYjJNTzZtU1RTaXBKdlFZLWVJYTJYQ0lMRFg5X0NydEx4aXpGdTRKMWJ4UTNRNU45dkkwN25oOEFHUjZ1WF93VEgtSGVjNm5XQzR5VHdUbjdkUXZCMTg5Z3p4dHJVTzQyU1Z2WTE2dXZnZkFSR0ZkX01ISDEwRER6WjZLQU5OclRRTkRBcC1LTExmbUd2bTNkTGp3bmFocWliWTAw?oc=5",
-   "source": "TipRanks",
-   "published": "2026-12-14T08:30+08:00",
-   "lang": "en",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "AI 基建融資新玩法！「拿晶片當擔保」貸款突破2,300億美元 同時釀風險",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuYWZIOWQwNmtvM243M1ZtYWlaVWQtVUtDT0tDNjVpYXlxUC1teUEtaEVJTWw1MTZTeUFoWUdFeTh5cFdJeE5ubk1KZXU2QnFSNF9wTzVzUU5nUdIBX0FVX3lxTFBIbUVrOVBuS0gyVkNEMGNyeXRIREFGU252ekdtMlpMY3BLNFYxNHNaS2JlWFRlV0pEeGQ1X0FsLWwxSFg0ZFJld3RQenJtUi1XTDFXanY4R05nUHVLNDZz?oc=5",
-   "source": "經濟日報",
-   "published": "2026-12-14T07:58+08:00",
-   "lang": "zh",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "台股攻防2／AI股還有未爆彈！輝達重審訂單恐卡出貨2個月 法人逆勢看好3族群",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOeldfaWZ2cjFxc3ppT2R3cHoteWRteEEzaTQweWQtenJncC1iOVpNYTVXYU14aFVtaFE4UGZqTXhYNC1MZDY3TWFnSGd0TkxqaXM5UFdXN3d0SFRaOXdiY29pWTMxUQ?oc=5",
-   "source": "鏡週刊Mirror Media",
-   "published": "2026-12-14T06:00+08:00",
-   "lang": "zh",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "Don’t Own Nvidia? Your Retirement Account Might",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZWw5M3NvNFF3WFlkbUxMTXFScDMxN0NnWEpMTWlfWl9UQThIUE1CMU1TeU9hTV9oX240UzRsMWh5NGJ5SnhiOVNvcDMxQi1WZ0huNHAwd2JIV3RqUUIxSzdzWmJWQ1hhVFM0dEd5Umt0djVydGZDaFg1ckVlaDE2UkNXZw?oc=5",
-   "source": "MoneyLion",
-   "published": "2026-12-14T03:56+08:00",
-   "lang": "en",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "TWA00 加權指數- 輝達擔保暴增、馬斯克示警AI債危？聖嬰推升運價糧價- 股市爆料同學會",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ReWptMHZaOVg4dWg2UF9fTGZjMDhFbHNDUVRJdkQxNHdKZklDMGx5aTBfSnJJQVQydkhodGRIeFdiWGFmMGtBdmxKNW1CS3lOdkZLbERFRnM?oc=5",
-   "source": "CMoney",
-   "published": "2026-12-13T22:44+08:00",
-   "lang": "zh",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "Here Are My 2 Scenarios for Nvidia’s Stock Price by the End of 2027.",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZzlZUEZUTnk4MEV0UGxhNzI0VEpVWUtiVmlkOWlGX2xaSlpVY2pHYVRJQXZqMkdzVWFYTnZLQnZ3allFOVV5ZzFfenFMTVd0cnViUkpmWWdaVDJPU0VfQndmbGdUQ3VZb3BpNjdkY3pMQ1N0WlUwdHdIRjJLZWRqMjh2VUJwN3pWU3hXaTlHUjh0OUtwVWNpYXFUUTN3M2p0a1EzcmtYb3RsRVFkNExV?oc=5",
-   "source": "The Motley Fool",
-   "published": "2026-12-13T19:10+08:00",
-   "lang": "en",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "輝達、博通牽動AI股洗牌！分析師點名2檔高息股、3類ETF抗震布局",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16WkJPTGhMaXM5ZjdvZk96WjNwYjdTYWNvbEQ1YWlSMXFheXlSaHhzcUNvYnY2UlhXLU4zSjJVUmE5SW1fR0VfMFU4aVJRbkFuWTgzdERrSlJ4V2R4MHJSTjBxR3Z3SHJEYS11OVRBT3VRS1U?oc=5",
-   "source": "民報",
-   "published": "2026-12-13T17:15+08:00",
-   "lang": "zh",
-   "nodes": [
-    "broadcom"
-   ],
-   "is_new": true
-  },
-  {
-   "title": "不只美光、高通！橋水基金減持輝達約3成 轉頭加碼「這檔AI股」逾360%",
-   "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxPMkJsaTFFVVo5eEhsemx3VXZCcTdjUk1xY0VBUXZfM3RDaUMtZWlFaG1FMHIzc0xENmNqMUR0dVhycU1EZlgzemVyU08xdkhQUFk5UHhacEpiS2FBeFg4VG1IOWxQVGhVb3YwOExSZ2lEWWVLaTNQRlJJZUphTmJWY2J3cTNtQnpfcGlod1dENkFELWd2R0EtS1hlV1ZRZWtqNGw2dTF0Zzk5ZWpKSXBsdG9xV1NMVU91cHpsdVFIMno1aENEX1RmVWd1X2JEX3c1TlVRT2dFOUpwWVBOQWZRVGp4X19qVVJvTG1aWkZwTTBNSFlxSXJBZFRyaXBxSmZpZ0VFQnpXRFA4bWJMQzZsbzFpSzlPckthb2ppRjItOWYxVmZDUGxobzRKWDJ4d0ZEM1lKWnM5elB0TTFmQzl0UGJDUjBXWHNDNW1HanFzc2w5NnM3WktScldZbGpKdXd1alFEaGlSN3QtQTRVcFNzcFBHVkV0R2dp?oc=5",
-   "source": "Yahoo股市",
-   "published": "2026-12-13T08:51+08:00",
-   "lang": "zh",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnFYTURNRG9WZ3ZQQllBQnFrbTRVUGZ3dzl6M09DbEozUnFFQmNSdUJBQzc1azRDdjQ5N3MwUEVweTJsLTRSamFyRng4LU5rYUJuMy1WbzVoUGhLdHU1a1pMbVA3MENQeFZOVFMtVTNQblVSeVFJbEFlTmJyaDJULTd3a0w5S3RFQ19SZklPUkhJY00zdV9lQk1JejhjZUNiM0E?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-13T05:50+08:00",
-   "lang": "en",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2027",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQczN3MHVQbUlkZXdFTlBaQ1ZZZ1dSQlQzNklwQm9zTUJtMDV6dGJuNmNXTF9JSWxQX0I2YVhEcXRpQ2k2X2hWY082V01zc1RVd3BUUEtqUUViVExrTWN4dThEV2dlWTlYMFEtbHZ5V3ExSkl3WENwZExuZlhaUDFfMzdYQ3JsZldxTDdaa2h0aFNVekhZS29YTWtrUTZZUQ?oc=5",
-   "source": "The Motley Fool",
-   "published": "2026-12-13T00:32+08:00",
-   "lang": "en",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "輝達仍是市場寵兒！美股23/5交易首周成交22億美元 高波動吸引短線交易",
-   "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxPS3VwWWtXUUF2TVpPTGx5S2c5d2hlbmIxVmEwdi04cHNrLW1EWUJkWXBCcm02bW5hWUdlemdoY1hKZmJTTjh6bzBqTzdKalFScEVmSUp3cU1PRHJNOEw3VmdWQXVyU1BkejBGenlWcEZ6ZV9qSWtOaXM0U1ZyaXM5dmdWck9DcVBNOXV6aDFiV2MycmVxMXk2aTJDU0dESU15TGdKU2RiTlloUC15MldjUTlkcXFVVEJtbzE2NXhFUFZuV083ZjdUSXg4ZU9kdzJiSjh0elVfT3lpaWpaWHJxaC13NEpRUzJHcDh6aWNVTDY2Y05rdHlmUHliRXU1aXl4SjY4Z2JSMDA2bDRtd1k2SWNNSFN2Ylc5eldqWV9Wc2UwWnV0cmdfVmNLVTZzVXY2TU0tNVEwemI0Q1hBRHBWb0FDeE53QUpqdVdSd0Y1a0RWem16cS13NDBnREpzNXRYUm9kZlYyaG5jNW5fSHJCQUJUbllaRkE1bEhuNjVNNW9mWVk3QUtiemRCWGVDR3otdlNzZ0JBT0V2alF6SzlSTHVVeFZpZm5BWXNhbkZpc1RMdkJiaWc?oc=5",
-   "source": "Yahoo股市",
-   "published": "2026-12-12T20:20+08:00",
-   "lang": "zh",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2031",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa1BPQ3lGNm9PbTNpRUJSSVRpbzE4OVFscExSWFZlbmtjSWlyYU9Cd1dSLXpKU1hQX0NKaDlXMktqeTZDWW5DY1Z5MFlscHR5WFFKT01wXzUtZ1V1ZVNiSHdyNU5wNXZ6RnFVYWtUMjFqSFI1NzBHR0hPTUlyZVJpdmVDUzZHMkoyM3ViQnpfc0xDSS15VzNoZE1nVHAzWWw1ek14aHhwMDAtVUJJMFE?oc=5",
-   "source": "The Motley Fool",
-   "published": "2026-12-12T19:36+08:00",
-   "lang": "en",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "Anthropic's Daniela Amodei took Nvidia's $10 billion—and is still fighting Jensen Huang over chips for China",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORENjQXRtS2dDNWdHT1Z3eW1DNHJpdUlSSXVGRzlaX2JCWjhTWmtTMU15SWd3aURwXzFPSjFVVmZOUU1aVW9GTDRaM1czRWRNTVJOZFc2bWlqdTdjSHdMZFVNU1JIWkdZNFlkdzBfWmF2WGhOOW9MT2lxR2RKbUp4ZXVXVDdMczlwVDlqMk5oSzZDZw?oc=5",
-   "source": "Fortune",
-   "published": "2026-12-12T18:17+08:00",
-   "lang": "en",
-   "nodes": [
-    "anthropic"
-   ],
-   "is_new": true
-  },
-  {
-   "title": "Nscale’s Anthropic data center stall exposes the weakest link in Nvidia’s AI financing empire",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYzMtb1ppV1BEUE9CZm5QOENjR2VOUW5zcjBFUGhVbEFLU2tWNFhJM2dPX2g1MElna18zRzhkcHd0MG80Y0ZzcDFBdzU5QWhaMWwwVFpZTjg2a0pkNk9PVFMtTE1rMllYamZZcllfRnNPMW8yVDFsaFlRSHhobEtvUGlEeXlqSWliYW9Pdk5ESXhUbmc?oc=5",
-   "source": "Fortune",
-   "published": "2026-12-12T18:00+08:00",
-   "lang": "en",
-   "nodes": [
-    "anthropic",
-    "nscale"
-   ],
-   "is_new": true
-  },
-  {
-   "title": "Nvidia Perplexity investment talks value AI startup at $30B",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13VmhWQzM0SkJpMVBLZVVsODRqY1EtVGhJNFNFVUI3UUVNcVVGY0RRLTBSTXpOSHJDNUZHcXZxNklhX1Zsc1BCVEk5dDQ0YXlQNkhsMEExdF9IT212?oc=5",
-   "source": "Tbreak UAE",
-   "published": "2026-12-12T15:46+08:00",
-   "lang": "en",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "美股「23小時交易」首周：輝達夜盤成交22億美元 亞洲投資人成主力",
-   "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxQZk0xbFpjTlgyblpRUFloNTR1MTZEWFJPaE1HN19jcERzTkd1WjNmd2hMZTZwMUpBRXNvRllpV1I0RzVqanNYRTI3TEcwdk5VZDYwc3VQeXRkQTg3ejhsYVFKQ0ZOU21vQWxFcURiWTJRSnJHd25zVUFkeHpseEtwY2M4UElJTVhORlh5MTNOb0xSOGw3TUJwZGRtQW9mZTRzYTVGT2lUeDhWeXhER3RoU1J2MDFjYjg3c1FuNEExdzgycmlxdnlwWWJmRjlPaEpPNW9MeHVvbnFicDVmME1nbHJ4MlBEel9BaXZ5azluYllSc0dJdDk4NTA3WENQY1BJcXVTNXJVUTlQLW9ocmxnWTRqQWxxN29ZWGVnYm1LdF9LLXk5M196SGVJQ1ZZTk9DU2NlTVp5SkZsaWsxZnZKV19ZM3RkYW50RnlwaHFHOGxRd1YwX0tSRmpXalIxZkNLNXZ2LUI3ZXR4VWxhS2V5SUpfVzdBdjRhamlGNWtad2RBUUc1NVEtZm9DV1BvSUc5N2c?oc=5",
-   "source": "Yahoo股市",
-   "published": "2026-12-12T14:22+08:00",
-   "lang": "zh",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "輝達改採「以租代售」引爆AI算力雲端賣壓！Nscale融資卡關、戴爾訂單恐受衝擊",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwZEt3ZjBRLVFSRDhxZGIyVl8yU3NoTEd0WnZiVzM5SGZ3Zy04cUZ2U1J3OTRlZ1ZrQWJiRE54UC15OFdxQm5TaW5mbUVDdEE?oc=5",
+   "title": "硬體狂歡正步入尾聲？高盛：AI投資2027需「拿出成績」、聚焦應用端、輝達遭列「待證明」名單",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1XREN1d1ZXVXZmUHVIUmZQZmVQZWRUaDV4T0cxTWJWMm1DMjg4THloaURrUWVQVDJHa0RtYjhqblpQMFhXZllWOVFyTndIZms?oc=5",
    "source": "鉅亨網",
-   "published": "2026-12-12T12:11+08:00",
+   "published": "2026-12-26T08:10+08:00",
    "lang": "zh",
    "nodes": [
-    "nscale"
+    "fin_GoldmanSachs"
    ],
    "is_new": true
   },
   {
-   "title": "科技浪｜看多AI，為什麼反而看空輝達和台積電？拆解Leopold 的投資人信｜Google 重回AI 戰場啦！",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PaWRDVUZuc3ZJek4taU9YZWhkUGx4NFVieUU2M3JWVUZpemdpVTU2bGpMQVpzcDBDWm0tbEZQTTJWZXpjVU5EZjZlWm9VTXpkdEhud2g0MFpxNnN2ZGdzaEtmbmJiYWFneFA0UU9TTQ?oc=5",
-   "source": "科技島",
-   "published": "2026-12-12T08:45+08:00",
-   "lang": "zh",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "華爾街啟動23小時交易制 亞洲投資人午休可直接買賣輝達",
-   "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOMWw4RmxTN0lBMktnR09IelFfdzV2eGVPbjdDUVhSbHY2VlpWNUdmYTB4ZDZ6N1BtUm84ejNTazVzMUFsR090X1pRN3Nrd3VfYU0waFQ2aUF0dGV3aTBPUmhIbTBUTXdDWkdZNVoyZXZIMWU2N3VjZUUyaW9kMUlKdFFXRkJTcmNWeV84Yll3NWhhLWpxbGRuSW1HdjNaRDZlc2YxZk4zOEh2N216dWZxVExGMU5DelF1TDdRU1FtaERyZG44U0pDRlZ6TnpkcFg5NEJoaGpiWU1OSzZFcDdmSlBIRHd4VHptdmhGUHBhZFVtR3FjOFhZbkFUUnljX0FmRkFBbmFsVHBZMzZjcFhNQlB1bTZKNE9RZ0I1M2kxS0pVYVozNG1hdU5wZ1cycG5SbTFkTDhFNmJfTndPUU1wZVIzaUxzamdfeU00QjFmTzlHZFRpbU9WVU9kazJRXzJVQTg3U0hGY1JvcXZHZXY5NExyOHdvSEVETnlVWXF2U2lsREtTOWc?oc=5",
-   "source": "商傳媒 - SUN MEDIA",
-   "published": "2026-12-12T07:24+08:00",
-   "lang": "zh",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "Nvidia Stock Price Forecast. Should You Buy NVDA?",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9TSlVyY010LXllR0tTVVR1TjV1clE0bER6QVVBTlVTR2hCd2pHMkNwcVpvSkxMZ0tPX0xQTmExd1hNXzhxOU1kcw?oc=5",
-   "source": "StockInvest.us",
-   "published": "2026-12-12T06:17+08:00",
-   "lang": "en",
-   "nodes": [],
-   "is_new": false
-  },
-  {
-   "title": "Alice Huang Held Stake in Data Center Network Serving a Chinese Nvidia Rival: Report",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wUzRORHdUa0pOWXFXVnZ1bTFLM3RKa3Z4SmREVG9SOU9BelMzSF9DYzZHdHBaUG56SWI4LUhKVkozU05Gd21RV0hmZG85ZU91WWZqQkdFd0ZYd3VheVhZbi1VdmpmYmFQWjZMRkkxbXBVSFNSV296X2lCTzFMRHc?oc=5",
-   "source": "International Business Times",
-   "published": "2026-12-12T05:30+08:00",
-   "lang": "en",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "Nvidia Stock Is About 44% Below Its Record. Here's What a $1,000 Stake Could Be Worth in 10 Years.",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORUlCWXd1Q0pQWDkydGxrdHN1ZE5MWVdLNHEwQ1lXMm94MkduczVWajFMcDNGZHZuVS10Vm9KQXBfejFTUHZfVUJhZmNmT2tNdHBhWEtZRnZJYmloV3FSaDB3TXdwUXdlUGItT0NfOVVtQnJxX1VkMHNxYUVnOXZjY0pJd2JxeFZMM1NIczd5MFZCTzI4d3pMUjZYcFowVk1feFNnaVRnZl9YQS1TNmdVbXFsWGlTVkpHc2Jsd3VNMG9oYml0ejAydjRRc1ZHczhkTnBhcktTWQ?oc=5",
-   "source": "The Motley Fool",
-   "published": "2026-12-12T04:17+08:00",
-   "lang": "en",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "If You'd Put $10,000 Into Nvidia in January, Here's How Much You'd Have Now",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNkw0M1ptYmY1QXM1MFpiYTAzTktDLW5sRUhLUWRhSFJYY2tLYVJGSkZmdXo5clk1bGhaZEJrYmhvTTRVWV9uWHd5VUhlUl9ndmhPblc4NWVBRUxFa2MtMWdacGRyUjRKc2FsMlQxRE40cnVYdGM1SnZhYmNGYUgzNFM5X2dHeDR2VXU1UHFDWm84SEdUZ1VYSA?oc=5",
-   "source": "Nasdaq",
-   "published": "2026-12-12T04:02+08:00",
-   "lang": "en",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "5 reasons investors are freaking out about AI and fleeing stocks",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM1NMVW9qNFowZjFHZnI0V0EwVEVfVm81SHRJWW9sVmFrTmRMV19qTTZZUm91SHVCT2pQcnJ1UThOTWxEZExlb2lmUXgzMnR5MzJzVzZMcDNER0JkVlgyVmFLdTRDMGFFNkhVQWh3UW5lYjIwVHR3blp5YzhuRHBpWjltVQ?oc=5",
-   "source": "CBS News",
-   "published": "2026-12-12T03:28+08:00",
-   "lang": "en",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "才警告泡沫！達里奧大賣輝達 卻瘋狂加碼「這檔AI股」",
-   "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNbnRGS2xqeTBVY01XRkVQZHJwR3dWdnJjZjlZZXpUOTZzUmZITGhDQmtiWG9taG9pejJMeDRQS2h1ZWtiNEJHWmhfNVNxdDBSR055TjF3a2hYbXJQRFhpMWZGYlpNdzA1TlVjZzZFaUtrclNrRWJQMFFZX0tianAyRFhyeVJxX1lvU2QyMEV4ck9SX3JfcjFoaExoVE1hcGFwb0JnT19KZUFkTHpRUl95TXV0YmRFaEVENzlQcUVNeXJjeGgyaC13M0RESHJVaTRvSXRUVmJoMmw2OENRTGxLMTJmTFc4VE1jWnJLTlFWLVZmOXVpY2NYU2dGRUYxWDlkaUE1bVNxa09zT1hhRnRaa0NFdjVJc0RvZ1NnUW5ncnN3ZlhRb1d0Q3FmOWlIWkdSZUJrTFlRY2g4Qk1PZUxiX2NHMWtqTUZhNUE?oc=5",
-   "source": "Yahoo新聞",
-   "published": "2026-12-12T03:15+08:00",
-   "lang": "zh",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "【即時新聞】輝達(NVDA)重挫創今年次低！聯準會升息與AI擔憂引發血洗，標普500大跌近3%",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbTNRZll2Y0RtNExtVUdfOEdZUlVjTlhBdXJad0hsbGNxVXQxUVNXOW14dklNQXVVam4zcllxRTRjRjdUYnpsYkRhRV90QVB5eFFZb2JfWWQ4UEFfdEhjY0pqMjQ1QV96bGdXTHFYNkkwNEF6Qm10UlJVcnl6amplRzJiUlc2ZmdMMGRmMGdYWGI?oc=5",
-   "source": "CMoney投資網誌",
-   "published": "2026-12-12T02:35+08:00",
-   "lang": "zh",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "Watch Odd Lots: The US Government Got 10% of Intel. Is Nvidia Next?",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM0hLUDdPVTlvR3VYT0RoTlliRXVDLU1GWnhLRlNuNUlzMm1lVnZzd2VxNl96eEZuc3J1cXFIeWlvaVhrSWx4dURxMFBFSHNVdnF3UDZaeG9JeHd0T2k4dVYyaHo5VjJiSUNGelR4UEIza0g4QUpBTUUzZ0ZlZUpfTjJYZjBmeUJ5ZzFOZFlaSEJRT0ZhcFRjNEtOLVVrYS1KckZxUGxBeEI5VHVY?oc=5",
-   "source": "Bloomberg.com",
-   "published": "2026-12-12T01:59+08:00",
-   "lang": "en",
-   "nodes": [
-    "intel"
-   ],
-   "is_new": true
-  },
-  {
-   "title": "【即時新聞】輝達(NVDA)晶片走私風波延燒！黃仁勳國會聽證引發憂慮，股價重挫逾5%",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRkVTVkRFRXE2cHpoRVRfNFpDOUhwVE1ndGNVWm1fWjFjbExsVkZFeHRvNkRxX255dy1xcHQ3dkNRVDhBSEY4cTdLQ25kbWVkV3VKUDdCMl9zWGxpa01GanZSVGxFS0ZfSEV3WlpGa2VaMjZQS3g2ZlV4a19CLWw0WV9mVVlyZkRNLVZ6SE1XRE8?oc=5",
-   "source": "CMoney投資網誌",
-   "published": "2026-12-12T01:49+08:00",
-   "lang": "zh",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "Mark Warner Rejects Huang's Claim About Trump's Nvidia Investment",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMHN5WWc3SDJ1ZkVQNEEzcTJtRFhhNVVRYUkyOENoMGV6bVRlWDU2NV9nZk9QeTVmVTVnSDd3dlNxTGZCaXhROGZLSmxyclhXVTkwQ1c0dGp2RWtHUmZTNkdjSGNpS2pNT1k3Q1FLcy05Tk1LTnA1YlNrcVdmQWl6bzhhQXktVU5w?oc=5",
-   "source": "Yahoo",
-   "published": "2026-12-12T01:48+08:00",
-   "lang": "en",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "StoneX’s Cody Acree Just Cut His NVIDIA Target to $200 Over a $31 Billion Rental Shift. Here’s What It Means for a 64-Year-Old With $150,000 in NVDA",
-   "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNYy1vbVpacFI3QlQ5UV9OZ1JMTnQ3ejVRN3RGVnhpQTI3THZEc2xzVl8yZVk4UXV3blRMbFYyXzhCRWxFbDMxMDRCRzdMZjdwdDRzNHdrTG9hcktYOWhXR2diN0gtcUs3YWFrWDQxdTBQTWowN1lFYkNQVVNBM21RVXAwV05DTmd6emtBYUhKRXYtdkxrcVlfQWFXWTBvZTgxamZ3YnhzSWJ0WThycDR3WElSUV9PcDg3NkVvMGhzYTRNUmc3M0xrbDF1bnpmcU1BVUVsMllNOHFXcWtfekVadkg3X01VcU9WbFZqUDBIbEs3X2ItbDU1WWV1VllTWnJ3SnRIRnZ2eWhfTGN6eDEyenV1VE90d0ZFc1hoMWlpTlZqZXV6NmRteHFXU0VWZ2o4Z3ZONndqRGJkdGlHNDA3RTI3ZUtOcXpC?oc=5",
-   "source": "The Globe and Mail",
-   "published": "2026-12-12T01:44+08:00",
-   "lang": "en",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "Nvidia Stock Is Down for 2026. Is It a Buy Heading Into 2027?",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0Jyd3RfZjMxTWJLTENRd0NFbldUQTg0dWw5ZFdNQk9ZbUlvd0xEempBN2k4aE1USWZoaUNIZXdnSlQ3SGhMV09aNE00bmdGVFpJS1VOU0lBcUZ1UF9adDhXSWJWSC1lTmNlb2pqdkZILWJnLTRUVk9MUHBscUdsM0FLTjRpcDRuZTVlaXFId0QyZ0ZUWEpQUUZ4dGdfN0FRU19Kdw?oc=5",
-   "source": "The Motley Fool",
-   "published": "2026-12-12T01:20+08:00",
-   "lang": "en",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "輝達股價逼近100美元關卡，1,180億美元擔保曝險震撼AI交易",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE83eGR0VDNodkJ2VDVCZmM1QUd1SWxjRGJvVjREU3Y2TUVBODZCZVFqWjJTM2JGZ0N3VmJEcFE0d2E2V0F2QVpGSTNib1NVRUFET2R6VGRpekFONGVER3BZbEJLNGhHcGpMX0pqMFl4OUlJcDBCVENaazZ3?oc=5",
+   "title": "克拉默出脫三成輝達持股，改押注 SpaceX 為更佳 AI 標的",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45YUVvTjMzcm9vVlZ5Y0tqNWhTeENmM0NrZEdwWWlGM1hfQkxVTjA1N3pMLXc1VDl6em1pRGE1RHhnbkRCYXVDYnFMb2Q5dHY5X0F3NEdDaVZ4ajZ0US0waHlmNnBfSmo2ZlM0SnMyeERLWUJfYlpMWTJ3?oc=5",
    "source": "BigGo 財經",
-   "published": "2026-12-12T00:55+08:00",
-   "lang": "zh",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "黃仁勳回歸行情蒸發！輝達摔回125美元",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uWk8wZmFlWWRNTUdYQ3BITm1FUGZhRzg1YUlDZGc5cG5tNFZoMnZIaHJRWTZuMExuSWpaQ2Y2Q1dRUkFmbWNwNzllVHVHOHNuVmxaamJfX3ZscDVn?oc=5",
-   "source": "鏡週刊Mirror Media",
-   "published": "2026-12-11T22:10+08:00",
-   "lang": "zh",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "175億美元科技基金操盤手砍輝達持股 轉押Anthropic與SpaceX",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82ZV9fRDc4UkxXQ3J5N1B6LVo5dUNlVVpmVmQyWTh5SUJOdnRRd0s3RkFyVHVaS0NsdkpWMmtLbE1uUUxvZENlZ1E3bl9IWWxSWE5YT2NmWTI3US0wcEh5WHNRUEJaUl9xc0hYa052S1U2RDNUN2ZIYzRB?oc=5",
-   "source": "BigGo 財經",
-   "published": "2026-12-11T21:55+08:00",
+   "published": "2026-12-26T02:57+08:00",
    "lang": "zh",
    "nodes": [
-    "anthropic",
     "spacex"
    ],
    "is_new": true
   },
   {
-   "title": "輝達金援的算力中心停工 AI泡沫警訊？",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80Z2JuNW9VejQwNmc4UThfQXBVeU1rcFhMSHlkUEZ0QzYxQkFJeWtmX21DOG03ckt4akdEazlZWERKdVZJWUY3aGRVN0J4aFo3aFo3eVlXWFBINlVp?oc=5",
-   "source": "鏡週刊Mirror Media",
-   "published": "2026-12-11T21:10+08:00",
+   "title": "「女股神」買台積ADR 大砍輝達| 全球財經| 全球",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE12RVIwSzBnTzJEZWJGR2s5S1RNTnlVWVQxSHpqcEVXQmpDZHp1amowSTdMMUZiMlA3dkpZdkJLZWFfU2V1QnpLTy1Ddl9SSVU2?oc=5",
+   "source": "聯合新聞網",
+   "published": "2026-12-26T02:04+08:00",
    "lang": "zh",
    "nodes": [],
    "is_new": true
   },
   {
-   "title": "Could Jensen Huang Say No to Trump if He Demanded a Stake in Nvidia?",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWmV2cVROTW1DNnIwZkRUN3hvd3V2Vk9LVGZsbUZmUUdnN3loOTNBeUJYaFVWc1QtV0N2LXYteTBHTDJvN093UTFPWVVoNEk4TW9xYU9IbmFoNXRlNlUwYjVfeG5wM0sxRVE5U205bFZ5UHIySEJjRDRNNE9CTnBoOEl5SC01TEhac3lVay1QOS1pMzlHZ195QnFTZlQ3RzQ?oc=5",
-   "source": "Benzinga",
-   "published": "2026-12-11T21:00+08:00",
+   "title": "'We're Essentially Going to Be Renting the Product,' Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here's What It Means for a 65-Year-Old With $150,000 in NVDA",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOTmdaNFc0LWE1UE9WN2tSSTlnbW95NHFua20yd1kyMURXYl9xRHJhME5wSG9PdjhyTXpzR1ZaRmp3QWFJaG1WRW5XR2JyR2poMEp5ZHY0NVBya2lhVXlRaHh1YzFhOC15YTBKb0JDYTVXYVpwTXNLb1dhaHdkVklqSENCVERPbDlmTFJzNHJlbDV6Vkk0bUpZT28xaUJYT0JtX0FqTlVTNUE1dUZxekdYZWRDWm41aW13Q3N0Zk01Mm5xY0w0R0N0ZXcxMURDWm43SXZ2eW1EeUFMcDBfU1NCUllSMXlNWXUwYTNic1JWRm5OZ3NpWmZXcHV5ZGI0VkdXYjJaTEhZejFrOG9sR3dQQVR0LVEzRkxQSS01cXAzRQ?oc=5",
+   "source": "24/7 Wall St.",
+   "published": "2026-12-26T00:05+08:00",
    "lang": "en",
    "nodes": [],
    "is_new": true
   },
   {
-   "title": "Could Jensen Huang Refuse Trump a Stake in Nvidia? - NVIDIA (NASDAQ:NVDA)",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNTVBRThDV2ZCc3haTVVVRzNYZDBOYkNCTUE0UFdiT2xXMlpWLTZ4VlFmMFAySFJRamdpMVpXXzY3N3U1ZExxc2xvLXpidHdkMTF1b1htS1NFZUF2NTdaUlBhcnk2ekNEOTlvdmM5bVR1N1dyQnpROVh0Tkk4bDlpUDJac3g4WFptXzlhQlFUbUNVUnpWSTRjOUtIZ2xhcEh4OWFFbHJxeHFfT29qVmp4bUV1ZHdpOTFGdExfRzdDR3BkeVBic2xkQ1Y5ckhNamNsNlJHUHN6cHVhNVgwOUxyUUdxb1hoc0ttTVh2ejNCT1VaczRuUDNnM2FtTW0?oc=5",
-   "source": "Benzinga",
-   "published": "2026-12-11T21:00+08:00",
-   "lang": "en",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "Why Nvidia, AMD, Intel stocks are rising premarket after Thursday’s steep sell-off",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM2dEczVWTXZNX2dCbmEyUG5melI2S3JCbWFQU1QyWUFKX2ZjN0NqZWR3M3FKM3Q1WDNPNHdnQmItZVUtT3hSdEZPMWJfVzUybXNlLTNNUHdpUEljbk1BcFlYTXdoY2FFQTBTVXdzTkhPLWZzVlk0eTA2X1BzLWU4ZEVKVFNrYlpWOUlZeDRxbG1hVkQ5Rk1Cc1ZBWVFXOExVVUVOT1EwQXNKY1FPS2EwRDh5OUFXVVQzeXc?oc=5",
-   "source": "Invezz",
-   "published": "2026-12-11T20:56+08:00",
-   "lang": "en",
-   "nodes": [
-    "intel",
-    "amd"
-   ],
-   "is_new": true
-  },
-  {
-   "title": "Nvidia's role as AI cash daddy is in doubt",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mSmV3YkJkaEEzR1dYYTZwTm4zX3VsUTBTd2oxOXhzN1hLR0V2MDZmNHkzcklUMlhqcGFIMTRKN1JmSDhESTNJQ05rMlNFamJDajlVU0ZZbG9WdkY0RDhWUXVFZGtNbXBjOGFv?oc=5",
-   "source": "Axios",
-   "published": "2026-12-11T20:21+08:00",
-   "lang": "en",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "泰國工業區投資創新高　工業局：輝達晶片禁令未影響",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IQjE5T1BPUkJ0QXp2YWZrVkJKZnBCQUdHU3Q2YkNWczdkSGdaXzVNN3A0R1dsRzMzd3lVam9vWTlQUGpJSXE3MWMtNzJfOC1TZzFaajRJdlpld9IBX0FVX3lxTE5JMFhzRzdKdC1USW5SSUxqMnUzNGJXZGZlNVBZc0RGTXVwTUR3dVNzX1BKd0J6c1V0c1YzeEVqcHpxNXEyLXlINnZuUzhMb1BZUFh6bG5ZanV3ZjFZZmln?oc=5",
-   "source": "經濟日報",
-   "published": "2026-12-11T19:12+08:00",
-   "lang": "zh",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "Own Nvidia? Its Profit Is Still Climbing",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQjhSTXVFTjRvNFk5blBXQnhnWVgyazhCUlVFbTZLQnVGei1wYlVlWXV2V1pINU95SElQQWhDbWZENGV3UDdrdkFobm1hdjdPWmhGcVIzUVEwTGVsaXpDNm5nbjZtNXE5dVdTMV9pQkdRRmlRM1pyWFlmaG9QbnJvT1lta0tMWmJ1aGEyNzkzX2dSYVQ4M3g4ZHk3S01xaXEtTkE?oc=5",
-   "source": "Trefis",
-   "published": "2026-12-11T18:30+08:00",
-   "lang": "en",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "AI基礎建設資金斷鏈，Nvidia擔保縮水致資料中心工程停擺",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5MOTR1aU9KQWFyZFBjMjZDRjhEWFZnbGpKUGlwTVRJUld6V0JtaFVLVE5rQ2JsWHEwUHhfaGhkeDVSY1ppSEtYSWpaSWxFQ3pkcVBpLW5CeEFNR1BMZ2hXcTBJWUl4dXphbHdvRGNVYVl0LWFXZUV3UDRR?oc=5",
-   "source": "BigGo 財經",
-   "published": "2026-12-11T18:25+08:00",
-   "lang": "zh",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "How Risky Is Nvidia Stock Right Now?",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTVpmNU12Q2FEa2FuNGo1QkVpQ05HdHR4d3lRUWxFRjM3SVV2dFpUWnVuMWJ4XzQtc1BTTUl5ZnBHdEF3R0JsdzB5UU1WdkFfcExGUDNVOFQxNjdjWjNWXzNPSHJYaDNvVHVwN1VTdHdOTmJEdDRWSFRtR1NaMm1NVGtiVVk?oc=5",
-   "source": "The Motley Fool",
-   "published": "2026-12-11T16:45+08:00",
-   "lang": "en",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "[News] NVIDIA Eyes Shift to AI Hardware Rentals for Regional Clouds: What’s at Stake for Neoclouds and Team Green?",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWVRtX0VoV0FZSzlpVndyTFJoNHg2X0t6bEJwV0Q1YTFYYzBYdFlIMkI3bXFfOTR6U1gzNHRkMkdOeWdZS1hHU2lybUJydTZJU1MySEdqbEN2WWpzQ3IzWFlTaUJMc3JNeHF6TUt5bWlTaWpGSWRJUGdTRnktNHBrVlpUbWdHVklJT2hDQ1JMSTFzQ05fTi1EOV9JVzJfWXQtV2JfalozQl9ndWh0eXR4TXFjYW9lX2tjODMxVDRLeVVBX0RPdDU3YjRsazczcXpHcUphNWRYX0FQdnd0bjVrNU1GU0tVSjk2?oc=5",
-   "source": "TrendForce",
-   "published": "2026-12-11T15:36+08:00",
-   "lang": "en",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "Nvidia Stock Is Down 47% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028.",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQkFBOW90TmhrLUhTRDJ2VXB2N1JGWGlnUTRfVVM1VXBMazkwNU5NRjlDd2dSNlN1cjNVcUxRVHotd1ZMY3J4QWgtZHBiRnNvVE8zSkNWLTU5R3RzVTRpRnduamp6RFdoNXgxcHhBR1dYWFpXRU1vV3QzUjQ0OHRsVlRkeERyWEZZeFY2bUh4WWNuR2NqSUtIYl9LTC1ZOHRSX0NjemdTeWZyT3VqMFpSV1lQNmFMQkV6ckU0WXlaOTRaMWhYbjFyYU5lb0k3VlItQ3h6N3Y5TlY4TFpUYl9jbWJxYzFCZw?oc=5",
-   "source": "The Motley Fool",
-   "published": "2026-12-11T15:11+08:00",
-   "lang": "en",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "黃仁勳將最新晶片「改賣為租」 NVIDIA將變成「國家機器」？",
-   "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQQ016SnBXSFRZTm5YamwybWdjY2pjaVo3TnBxMUF4MXR1Qk1CbGpxZkU3M1hIS2EwSFFDVmZfWjlIWFpTVF9ya1N3S2loU2hKOS1jTm9vTlhjZzNZMzhENHM4dEZqWFVWenlpWWI1dlZObE1mN0EyZHgyS0lFM3VZQjVGbVJNeVJfb2VESFRaMW1GQjNvQ2NaRlZzZUpkemM1TVNYenhwSDhrMDJlV25KbTkyU3Z2LUhwUHdDNTZqYWo3Wkg5ZHhvVWh2VmIzTjkzZWVqNkkxR2VvVkNxLUJFdERsR2ZKQ3Q2MnNzZWNfcTB3c0JFT2JXZVVOLWlaLXdsOFRDbUFnazZYMDQyOVM2TzZKRTRXY0NucVVZWmI2dEc5YXd4cUtDSHBfQXpJTEtlSW1SV2Q2TDg4SHZfWlphUUJmZzJVaG1PaGxVNUNMV0JrUVZzeEhQckY5S0RrX1lORlJnb3Jn?oc=5",
-   "source": "香港01",
-   "published": "2026-12-11T13:59+08:00",
-   "lang": "zh",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "輝達撐腰也救不了？AI 資料中心 446 億美元合約爆融資警訊，台韓日股市集體重挫！",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNS1ZlTmdpcU56aDhBZ2pwNHdlX3JkRWdVbHJxMWtuaEk5Qmo4SGwtVXo4VkpCUUJFNE9nOWlneGNFVktBcUxHQllTZUMxV1VadWZpOXc2RHZsRFNINTBveDYyT002cTdMaFpWUkZuUXZDamh1UHkxS3p0aW9GSzZuUnF4QUlROGhYWHBPUVM4Vzd2TWNWTXRfODctVmJ3QkpnMFE?oc=5",
-   "source": "區塊客",
-   "published": "2026-12-11T13:42+08:00",
-   "lang": "zh",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "輝達信貸擔保談判未果　Nscale暫緩Anthropic資料中心工程",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5MGgyMTN1S2xUREVpSkpsOE5OeDBtMmlCOW9SVjZRbzJESkJ4WHp4eUdBSC1QRElvVTRxc3FBbmxmVVJNc3NSbmVFcGpzSjloNFHSAVBBVV95cUxPQ21jcUVQaDFyOGxRR0xEa3NSVzZYaGt1THdBUDdkQlFzelAzNndjMzlaUS0yZS1VbkpVTm9RaFczUUc4YjY0ZHZqMzBQMXphSw?oc=5",
-   "source": "ETtoday財經雲",
-   "published": "2026-12-11T13:16+08:00",
-   "lang": "zh",
-   "nodes": [
-    "anthropic",
-    "nscale"
-   ],
-   "is_new": true
-  },
-  {
-   "title": "輝達金援卡關！Nscale急找錢 擬售旗艦資料中心園區",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1NVdrXzdWdkx3SmNDOUpJVEJqcFJ6Nk9aaWlqb1JIeklWWjEzZ0dPRzdEelIyMlhJem1lamtTaGZOVlJhQkhKaUNJS2pTajJPOEEyQmlhVDJTQQ?oc=5",
-   "source": "東森電視",
-   "published": "2026-12-11T09:52+08:00",
-   "lang": "zh",
-   "nodes": [
-    "nscale"
-   ],
-   "is_new": true
-  },
-  {
-   "title": "Anthropic 資料中心融資卡關停工，輝達、AI 股跟著重挫",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fZTAtMlBnUVFmRVdvZlJvZG9KY0cxWFprUER5VzJzSjg5TjlpM291azlXaVpia2pKMklKMGpXMDMwSHJlcV9TdHVaVTVocEc0QjFlMm93NDJ5TW1NYWtkcTl0NA?oc=5",
-   "source": "鏈新聞 ABMedia",
-   "published": "2026-12-11T09:26+08:00",
-   "lang": "zh",
-   "nodes": [
-    "anthropic"
-   ],
-   "is_new": true
-  },
-  {
-   "title": "Former ‘Anonymous' Author Miles Taylor Claims Donald Trump's Interest in Nvidia Stake Could Be ‘Attempt to Influence a Witness' in Jensen Huang Probe",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS2g1aGlOQlRud09YOGFsYkdqX1JJMWlvdTRDRnFFUVV3cHZMSlpLWkZhNHZrV3JoQVNUZHhQYng5MW9NUG1JVlI0ZlpoTDNlZm1jcW9ELUNHcTdPemRKRFA4T2l3WjRkRHNXcVlRdElBMmxHYzNRU1F0NzFwM1Q0QkR0VW4?oc=5",
-   "source": "Yahoo Lifestyle Canada",
-   "published": "2026-12-11T08:12+08:00",
-   "lang": "en",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "美股道瓊瀉逾1586點、輝達挫5.4% 馬斯克：AI債務危機已來",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FVlo5QkFQNHBTOV9zT1I4VldXRUY0V1YwM2Q1SVZxb1R2Y3AxcXFXbjF2Rnl0VEZLUGdyQ3BoZ3dMQlJRUzctNDlLYTdHcEU?oc=5",
-   "source": "TVBS新聞",
-   "published": "2026-12-11T07:23+08:00",
-   "lang": "zh",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "The Road Ahead for CEO Jensen Huang Will Likely Be a \"Roller-Coaster Ride.\" Here's What a $7,000 Investment in Nvidia Stock Could Be Worth in 1 Year, According to Wall Street.",
-   "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNVTc0SUNqVWg0UEFnWkg1a3dPSkRDeTFNYTRpMlBfZ1hMM3M2dnFvdUNZUlE2UEFtZ0ctMkhwRnNuS3ZFV3ZxaDN3Y0lldS1hN1JiNkNEYXN5eHdiUFZlZnBhdERUMC1zNGRua1VqR05pSDhUamhDM2xDenZKWVVHeS1XTUQ2OWhqUzFRODhNdGVHMng5dnYwNDc4UWlFdlplT0VfX1dvRjhnOUdseFhDYlg4VVVxbWEtUFVRYWc3cHc4YWdwbGQ3WUhQTG5naFVmU0hkZWt4OEl0TlpWNlZmeXFSUERZeHRsZHVjOGpNemRNT0VqY2o4RFI0Z3VNdmthVXpzMHRwamx3eVp0cHNHWVNLZ1pSVTJ2VzAtRjE3alR4bmxnX0ZORHZHNVhGU1NhemNvV3dIN2dPZlE?oc=5",
-   "source": "The Motley Fool",
-   "published": "2026-12-11T07:00+08:00",
-   "lang": "en",
-   "nodes": [],
-   "is_new": true
-  },
-  {
-   "title": "【即時新聞】輝達(NVDA)市值蒸發逾2.7兆美元！黃仁勳回歸漲幅全吐回，面臨AI調查風暴",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTDRTYi1PSXRZaUlmRTNNT2gzRnpQd1d4c1ZxNkpybHNDZXQ0Y09na1QtZjVZN1pia1NEcW5kWEI0UlFqZHZYWWNwVWUwdmVlZThoLUV1Q1BzTENtcXhpSVp3Z2tNdGJDVGJnX0hCVk1hM25iSHZnN0ZKYzZIc0lMZ2RoRnFDQ2ZoS3ZmQ2NVV28?oc=5",
+   "title": "【即時新聞】輝達(NVDA)股價自高點跌約40%，解析高管爭議對基本面影響！",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeE1qT04xekdzcXJVQ2l3aTJrRDFReHd3N19saFNLT3dTLXZ2SXJYeUxsVW4zSFN6eEZmVFkweWhicldpOWpySldIQ1I5STVsUUZaalNhTzd4NnNGZUswT0xiWVQtMDM1Mmk3dU16UDdDMWFMWG11bEZzNHlINXZ0dHhISXd6ZUp3Y3BmVWxlUEg?oc=5",
    "source": "CMoney投資網誌",
-   "published": "2026-12-11T04:33+08:00",
+   "published": "2026-12-25T23:06+08:00",
+   "lang": "zh",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "華爾街「追星族」大崩潰：從 Nvidia 到 American Express，CEO 變偶像正讓投資人付出沈重代價",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON2t2cC02M21kQ1lPdkVaTnYwTEFMakExTDdoU2d5cnY1TmJYcU0tRWVMY2pWemJXT0l4YzFRYUlMMWlrc0FaY2lnQjZpbTJOWV9SYzRWaTJIRVlkV2lzMEE1VXF6ZElaXzg5ZldDRmdpSHZSa2lLNkVIUm5LUFBScXRIajh3UEh0ZnQ3ci13?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-12-25T23:00+08:00",
+   "lang": "zh",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "My Christmas message to investors: Jensen Huang isn't your investment strategy",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNkRHZF9hQjk4dW1pWHJMbldLelhJcjVWNndZblRwVk1wTmtLbXA1R28wVWloc24weGhhZEdKQWxYVGRUaHJpQmNKSXJQMXVIMVZZN1JvTjg5OGpLYkdRYWZqM3ZoTHBMcnhfSWhNOXRGSHhka1YwUFpfNTNDVjVuLTBiakowc1FGVjVHbjBJMHhVRnJFR3BiWlVVTVNxeGNISWloLVlwUjNsbzNiUzV2YTdUemlLLWtWbjFUaFJhMG1LWDFiZmc3a1VuLUI3NTZGdFZzdzlYQQ?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-25T22:00+08:00",
+   "lang": "en",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "Why Nvidia’s $70 billion AI spending spree could slow in 2027 after S&P downgrade, chip probe",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZU0ya3gxSXM1TlM2OEN5ZkJyWHFYTUpfcHZnaF9hUUoxVkMxc1pMa2dDMWlUTHRYNEt4Qko5NmpfNHRaRWUydHJfNE5QM2hVdzR0eU5rNHo2SEVELTg4U2FaQnJkLTJHNkdGZVk5LXZ5eE5KaUxqT3JWaHVrVy1SZVBMR25sVVRDd2NZVHdMdTcwWGtwVUhqckVhdjRnVExoTnBXdHBLSDVVaWo1ZlVDUTJiampLZzdvZG02Wkx5WW41RUJmdlk0VkpyaVA5bThzdU9sV0lpRXNfc2tkVUVZM2VFQUZaUdIB6wFBVV95cUxQRFp4RG9xSkFTdzZsRFh1dVE5Wk1KS2tFeHFPX1QzQkZBUktPak9MbTk3NmlUaU9yRVZHS3NvMW9lY1k2Q01uaVhkODJab2ZQa0M1WVNrc2Q0NFl2Y2h5RVlLNF9ZSHFna3dtWU9jWUpDMFhUVUEtSU1wamFyQ0lEYi1keEZ6azdDLUJfRzB0R1l4WXA4TUpNT2xvdmRfYzhEcGFMWFJWVG9CN0htQ0pTV1NSS0w1cWxidjNKSlNEZG8xbDhlUXlzLWRzNFZoNW5LV0xXeEpaZlloNFc4MXoyUVNTMXNISXVJU3dn?oc=5",
+   "source": "Livemint",
+   "published": "2026-12-25T21:17+08:00",
+   "lang": "en",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "美國國會通過《現代化出口管制法案》，輝達今年以來股價跌幅達23%-財經焦點情報站",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVV9fdUc0NnNNelBwdi1WM3AwQi0wbFhLZTdjd1pQX016SW0yVWNJMUh6ME43VjQ3TEhtcUtlenVYLWN6NWFWOFA2UTBnaGNuQ0oxRFpVRC1jeGdWNFdTQzE4NDFQTm92RWZ6LTJmakpkcUQ3b0FKWFpnR3VCTFhyVnZB?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-12-25T19:06+08:00",
+   "lang": "zh",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "SpaceX 成為輝達最大客戶：2500 億美元晶片訂單背後，馬斯克與黃仁勳的科技版圖",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yYjdwRko5M3pteEF2Z3ZXMGxTdGs2am42Z3d5X3BrQ2ZzZ1pCYUkyaHl0VDFQMDJFSW5razQ5S0tMSkNQN2M0ekMyTHNtaFlHU21WcGxQeG1kMW43dmfSAWNBVV95cUxNLVA1Y0tYUDkwZ0RJejBXaUpBUjh4X3JxdzE5cFNHRHNHVGxCV0pkZ3RWM0ZFdkJHdy10UzgtNm1iX2ZOLXJpYXVKVlJKM2VnS0VfV2JSX0dmWlRwUGZPQXpNdTQ?oc=5",
+   "source": "vocus.cc",
+   "published": "2026-12-25T18:33+08:00",
+   "lang": "zh",
+   "nodes": [
+    "spacex"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "黃仁勳並非Nvidia現時唯一問題 其2027年財務業績更大風險在此",
+   "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPd1RSa3dxX0JsRTJXOGVMbWNqT2psWnEtUm5NNGVRRDc4RWtYTUQ2Q1UxdHM3b3BoelQyMXZXaHBSVWtaSXBsdVkzM3FsTklxV1B3MnBPMjBsREpUWm4taXRfUlZzeWgydWZjUUZSZ1BzNXNGUkVqLW9EQlpRb2k2T1NEZUlZQUcwd1RZQ3BHS2ZkNUwxYm4wTktzWXo3eXlzN0JGTG56UHQxcUFoU0VOMVFwMlpmZFZQVjkzeEpvTUxNSUNfemFSRTZFcjJ1bDhyR2VsVF9BVllZNEJOR2Z4c0IzdjF6WFN5cG5MSmpLRkdNa3pGM2RRTXhIZFNZTVRlSUNvSFMxWlZHQ0lCUWtrR0luNHUzUkQ4LVVjLVNnZTQ4M1NsUmFGZUVDcFBsUlVLYVEtTk0xTUo0M1h1WG9MNUVGY1NKaGVCSktXNHktNHdCekFJTjBfTWlOWHY1RThycU10WGR6VHlXWTVoMzItRF9lMTBPQQ?oc=5",
+   "source": "Yahoo 財經",
+   "published": "2026-12-25T17:35+08:00",
+   "lang": "zh",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "「女股神」大舉加碼台積電 近日至少砸近2000萬美元 Nvidia持股幾腰斬",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ySjlJNTNzNVdqRW55WEdqSXR6cWNBQjZwb29JbFhBQVlQdnlGMlJEUktCNTROWmx1ZTUyNEUwMXItWHpCYTh1cVgzSmN2a2luZW9NTjA5Sjg2SkVJRVdQeGxn0gFnQVVfeXFMT3NtWDd0cHVrdVZaZTRtdG82Ulp6Zzd6WWI0LWlkOG9DczJTbzkxX3RfcHBWV3lpRnBiNVNwMFI2YzNMU2wwOUxjdlE0Xy1HR3QyRVBoQk1PVzhpNW1GYnlDSWFFN2NGaw?oc=5",
+   "source": "世界新聞網",
+   "published": "2026-12-25T16:15+08:00",
+   "lang": "zh",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "木頭姐加碼台積電ADR近2,000萬美元 旗艦基金持股比重已超越輝達",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBReF9EMXB2OTJLV3J4XzNIbzEtWWVtZ0pmSTVFclRPell2RmxtWTRXU1h3Y2RzYzQ0QkJ4aUZEX2xNa084ZmZ2RS12TENGMkdpOFVEMXpR?oc=5",
+   "source": "優分析 UAnalyze",
+   "published": "2026-12-25T15:22+08:00",
+   "lang": "zh",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "「女股神」AI持股大洗牌！砸近2,000萬美元加碼台積電 輝達持股近腰斬",
+   "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNekN4aTJTMWxscVVTOFhxTU1ialZRUWRjVWVIclJYZkZ3SGhhR3prZnZocW1uZG55NG9semNTdThreGx2Y2xrTGt0S1laV0ZvZEMtMTlwQ3R6NmF5ajU4T3kzcFpuSV9NbnkxcUpmM2FValgtLWg2T3JpN3JUeFlNbnhSdURfVU56eFdnd1FmNHVRZXRTUUhraFZqN2ZYSGhva2hkM2lTdFFUWTktbUxWTUtVWkFKMUduX0tZSm4wS043bDdmYm5CQnJxT203TmRYMEdFbUQxS3ZSdEI4dFFQTkdZb0xsZURlM0dZWm8yYjlPX281cDVnRHhzcUo3dnRnSWZCWWFwZGFKYlpZX2VqeThBNFQ4YjloOGIzUUdLcW44MDEtYWdzYTBUcktoTHY3Q0VncUlZc2dITjZYOUpzVjJFdjdidlhiZWtxcHFkZWtWYndQUmtRN2xjVXdIdUNBaXF3Nk16ekQ0aG1ZeTdDazl0TjZOeFlyaEVQUHBxZWNDZw?oc=5",
+   "source": "Yahoo新聞",
+   "published": "2026-12-25T15:21+08:00",
+   "lang": "zh",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom.",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbjF5WXNTQ3JabGpIalVLaHpDVWtLWGh1VWVtT1UyMWpwQUZTVTR6Q1ZONnVja2xQaGFqSHNqNGQ4YUtTX1Q4dEFCNGFKbnZyekhnTHM1RWtSaGxvX3M3dWxONUN5Q0pIRi1jTVZBQ0I3aGdvR2psb09NVWh5Z1FjM0hhY19MdGROT2k3NGRnWWlzTWZuYlNZMkV5Um9ReFVocU1OZy1vRnVSZFRKdnJBTC1EODNrcnQ1ZEo4NG9fbmpmeFRUUU52SnFkWW1QdGEySnJnMHd6aw?oc=5",
+   "source": "The Motley Fool",
+   "published": "2026-12-25T14:11+08:00",
+   "lang": "en",
+   "nodes": [
+    "broadcom"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "SpaceX傳砸2500億美元買輝達晶片！從「算力荒」到「天際線」 馬斯克、黃仁勳牽動台廠5大投資賽道",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBPMVZkX2ZjT3BKZHRwS2Ezc3FsbUJucGJKM1NwcjlLV1lpXzN6UGxtWGJ2Sk5TaWFMendCcjdVSDlsS0VJYnNtSkxEQmtSU0xUbmdJeUNCOUZ4dVREUG1DcmxkZDNMSV9BQkJpUmtzWVB5cVdnSXN1N0ZGVQ?oc=5",
+   "source": "財訊",
+   "published": "2026-12-25T13:10+08:00",
+   "lang": "zh",
+   "nodes": [
+    "spacex"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "5,000億美元AI園區融資生變：SB Energy上市擱置，輝達1,050億美元擔儲存疑",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hTHFxWUR6aTlvQlp6ZFVVb1pyVWY4dFRmMUZ4RlZ5bjVISlNWZktrc3lCOG5FSFk1b0JXU3dCS0ZuX2VuTUdSY09xVko3dTlhVGU3WDhmbWJxanlTbXdIS19KX0NWX2lrcEdnQXZ1TkxRaU9hS3VlSFFR?oc=5",
+   "source": "BigGo 財經",
+   "published": "2026-12-25T11:55+08:00",
+   "lang": "zh",
+   "nodes": [
+    "sbenergy"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "「女股神」大舉加碼台積電、近日至少砸近2,000萬美元輝達持股幾腰斬| 全球財經| 全球",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55elZNc2x1Sno1WEhTNVpmdVV2NjJ6RzFDZ0NjZXJwVTFyeU9lR2oxQUxrNlhrUGlpVlR6eGhXd1BaaWdCb04waDZMYXZkaTFH?oc=5",
+   "source": "UDN",
+   "published": "2026-12-25T11:51+08:00",
+   "lang": "zh",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "軟銀暫停 SB Energy 上市，輝達千億擔保添變數",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZHRGSG5fTUp6b1FxSFprbGVSN0ZvRmxZaDlzRU9oSGFqbFRRNlMtWWFhRVQxMnJyblJXYmJDQ2FBMmpJYVEyY1dkMm9Wcm9FRXR1cm1mUmQydHV0ZW5BbmZjYzJCOFlKUi1oalZPU2lBT0NJN01FSDVIR2gtejBKYVFKMU5xUWFJRUw1eE5iUjJhQ0REQzM0?oc=5",
+   "source": "動區動趨",
+   "published": "2026-12-25T10:52+08:00",
+   "lang": "zh",
+   "nodes": [
+    "sbenergy",
+    "softbank"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "輝達褪色後誰能接下AI商機？《大賣空》貝瑞已買進博通 原因很現實",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VQW1GVHFiZ2ZPWTVMZ0FNUG1QV3poSy1JbHA1cTZ3R1dOTDhUemZfTldVTEdkcXF0VHpfZmVzOUJ4elRDd1dTVndLRTNoVE5ranJvbzNZd2NrYzUzbmNJ0gFkQVVfeXFMT0ItUEJmNWRvTjBBRExsTUJYVXVxUVZVU052ZlZfODBXZUlGcFlJamdMMGVDX2pkeTlXVjZzekh0RGsyV0pqRkI3Q3BjelYzaXVWcmJsNG83WGwyQWcwRTk2VzBPVg?oc=5",
+   "source": "自由財經",
+   "published": "2026-12-25T10:49+08:00",
+   "lang": "zh",
+   "nodes": [
+    "broadcom"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "軟銀AI開發籌資遇阻、SB Energy傳暫緩IPO 輝達千億美元擔保也有條件| 全球財經| 全球",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwcFNIRUtYUk9idWNvb1RKc1ZPNEZnUVA1WlY3dVFrT3hvSGdMa0pQY0tBMlJqQnk1cmUyN2cwUmloNnoxWUZ6UEROZjNDZWdn?oc=5",
+   "source": "UDN",
+   "published": "2026-12-25T10:37+08:00",
+   "lang": "zh",
+   "nodes": [
+    "sbenergy",
+    "softbank"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "NVIDIA Backs 4 Korean AI Startups at Seoul Forum",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR2dMMDlSM0tUbEsxMGxVMnUtSkZiNm1uemN2bjRaUmZxV3JoU2d3MXNTMm9RZjNlb3VDRmpaRjRrRXJVSWRPZ3JnV1dRNnZUVWM5X2U1SExFQWNSVHQ1RlZlVFduWmpqU3o0SlRGYjEwNWdHY3hzVlg2dm5tZW0tTw?oc=5",
+   "source": "shattered.io",
+   "published": "2026-12-25T09:31+08:00",
+   "lang": "en",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "美國擴大晶片出口管制，輝達中國業務添變數",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQkx0REdscFQyN285X3pDOGxfMk83cVB5aGpiamZnSUJJTl9xY2JfeWxxX1V4bkNDdTgzZ0tPa0dadWFpdzFqSEJUV0hLZ2dsZl9RU20zQ2xrbkpvUXFmR0padklXWUpFYllQNGdTRTM2dmJYazZNYkNrZWVRUXV2VjRhVlBTT3c?oc=5",
+   "source": "TechNews 科技新報",
+   "published": "2026-12-25T08:52+08:00",
+   "lang": "zh",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "Nvidia sells the chips. Four senators worry about it owning the shop",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWnQ0cXlGSXV0bnRMM2h5bGZkLUh2YWN4c0ViX244V3NkNVdSZ2dxTW9yOXpiaUZuSmZpY3ZYU2wzMEdSZGN3LWhRU2o2YThrRDJHYV92WkJ0SGdfLWJtMnNrVjFKMVhwNU90NFlWVGRmaV9CWEtOZ2pHZU5PLWxuV0R5WldrdUg1UDJOMXd3?oc=5",
+   "source": "PPC Land",
+   "published": "2026-12-25T06:01+08:00",
+   "lang": "en",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "Prediction: A $10,000 Investment in SpaceX Made Now Would Be Worth This Much by the End of 2027 if It Adds 20 Gigawatts of Compute Capacity",
+   "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPNEo5UnRucmxoTlZYQVUyb2Q1cmcwR0c4TUJpZFhFSGJGNEEyVTFobUZkd2gzaWlPYjZTcmhLWnU4OGFVWWctakp0RE83NnlydDhITEEwczUySldoNnJYclMyN0g3dUxYS3RHNUV5R3lQcVlfSTktMVlMQzNBMW9GSVp1TWhUV1lLYmRYc0ZJb0ZmclUybkZtZDhKUVEwcC1UbGxmOW90SWxiY0x0bjcxVzlqcXIwa0xnZGxZX0RNaDBvYnp4RHJQRjlzRkY1ZTEyWUo2eW1IbTN6Z2NEQ0ZZbmMwVjAwNlE2eGg3ZHp3bnBSTjhCMHhTU2tDZjZGdTVEUjdaMTVBMVFvVWtkaGVvYXhScml2alRUaTJRWjRJQWpXc0dwQ0Z6M0FTems5VXNQOEJMRXZsanA0SlJYcWtDTzNxQQ?oc=5",
+   "source": "The Globe and Mail",
+   "published": "2026-12-25T05:18+08:00",
+   "lang": "en",
+   "nodes": [
+    "spacex"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "【即時新聞】輝達(NVDA)本益比降至8.6倍獲大戶狂掃！中美休戰助攻美股迎聖誕行情",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVkNkTDg1MUlmRWtMRHdCNDBrekVyb0k2aEY2QTdLWjk0NF9IX0djeWZ0SEd5Z2E5QVo5cnMwOGx5WXVNZloyUUFTWWpiZjBSVVBNTjV4MmcxbGVpZkkwZW9CX2VtR0NINl9JLW9xb1h1VC1qWjAyS3gwTWNfWTF2NjJTUWREZ1NEdkhldVBqUzM?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-12-25T04:46+08:00",
+   "lang": "zh",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "【即時新聞】Continental Resources(CLR)砸64億美元重返委內瑞拉，開發300億桶重油區塊",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNmt0WHFxQWljMTVuaHh1TUxiMGlmVkRza1pzaEVlU3R2amcyM1pJbXFpSm85Vmx1ZVA1QUpTaXhRM0xMNXQ0cXViNWRTNElqYmRxelRIbzMtYVd6NnNlSXF2dTJxNDdPb3NkOXFYOGFuR1Z5MjczTWd2NzlNd3M1eGU1QWtGeGhNNFkzTkM2Q3c?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-12-25T04:06+08:00",
+   "lang": "zh",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "TWA00 加權指數- AI失控引發監管聲浪，輝達投資放緩牽動台廠- 股市爆料同學會",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pQUtLVFFkQWtOZWdKcWg3Z1ZMc3V0d3hYN2ZlR280V0JxYUV4ckFZNlhOQWhwUk0yRzJVS1dPbkczVVhhSEZXRk0zbzhIU04wcjhISVNEQ0U?oc=5",
+   "source": "CMoney",
+   "published": "2026-12-25T04:03+08:00",
+   "lang": "zh",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "輝達撒2.3兆台幣成「AI央行」 明年出手卻恐縮水",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE85akctMFdPODVoay01RjF1OUVBMnZ3VnhuWVg1V292Zm8tMjBsVzdldGZVZjExdE9TamExZ0ktdEF5RFJsTk1OX0tpNA?oc=5",
+   "source": "三立新聞",
+   "published": "2026-12-25T03:18+08:00",
+   "lang": "zh",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "Broadcom's AI Growth Accelerates: Can NVDA and MRVL Slow it?",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMTRYLWFhYzlfMFBTYjNVa2d4NWNlN3haMkhFTDQtRk5KaFBpOFdWa2xhd3ZOWVp0T1BFWjlRZmNvUTlwbjJfU0gwOTNHRG1WWk5aS0hvVEdaUjhuXzBnZEJ1RmcweDFoRUZ1djQ3MFRpcHd3R24ycGZzbEd4b3hFdHBoVm1DcTJtbUR4QzNGN3liUTVDOTUxU29qLWNEbmplMHpIeWpaQzdOY19qdFhaZmQ5N200b3dLbXh5TUt0SXBteTB2cW40cHRkOUh5TkhhR21Ycm1jYkxOQQ?oc=5",
+   "source": "The Globe and Mail",
+   "published": "2026-12-25T02:49+08:00",
+   "lang": "en",
+   "nodes": [
+    "broadcom"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "【即時新聞】AI霸主輝達(NVDA)捲入晶片風暴股價暴跌25%，市值蒸發逾2兆美元！",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORmRVd0o1NW1uVXJGTUQ3NFpyQi1oNnZQbUxYaV9xckFUVVR5WmFXUUliVUtoM1BQTDFpVzdPcUpqN2dQN3MyVG1TaXhMT2R6Zi12SU5BNXJLRjA1azNKNWhEUURQdk9ucGtaNFRWOVl0YUV2Q3gwVzFNWEZRcVRuRWU5eHM2cXJDM1RDSVRRLUk?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-12-25T00:36+08:00",
+   "lang": "zh",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "麥可・貝瑞 看好這檔頂尖晶片股並認為輝達的主導地位正在消退",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5IU3hEY042aDY2M0RBcDJYUGlycUFuTWtpeWl2d1dIYzN0ZEFwTjNWQlV5M1psSlptOVRPb3U0eV9UR3NzaWFVcXRiVmViVTdHa2QzZktHMA?oc=5",
+   "source": "Business Insider Taiwan",
+   "published": "2026-12-25T00:23+08:00",
+   "lang": "zh",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "Nvidia put its name behind $118 billion in guarantees for the AI boom. S&P just cut its debt rating, outlook negative",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDd2VWszUDk2WkctNjVLMFBtZUVsLWROeTJqQUx1cXA3ZnhGdWtta0FULUkxUjNoU0dYMmFvdEZ4eUVQTUlQcHBqc1MtMU1xRmE4LUJPckk1bUpYTW4zMXl3akc3S0JHN0NMS1QwY2ZmbjI1eDJxcm9HMTRvRGxBY2Z2SU9ySWRTcllWTk5MSGgyTF9zYV9V?oc=5",
+   "source": "Fortune",
+   "published": "2026-12-25T00:20+08:00",
+   "lang": "en",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "【即時新聞】蘋果(AAPL)靠穩健獲利重奪市值龍頭！擊敗輝達(NVDA)成AI熱潮下避風港",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcnc3NlBwdWtYcDR5QksybGxUaEZVRFRyNjIydXNQaF9Gal93M1k3MlRJdXBCOGxkRUhBdVJWeUJzeHYtbWUteUhUR0dUVTdSZHVlNzdnSzA2ckZIRnhoSzNKT3N2MEN4MzZwZThNT0t2TGk1dUx2YnczUHdDakZsbFItQ2hjRjdYUFJyVmJLMlA?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-12-25T00:06+08:00",
+   "lang": "zh",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "Not Nvidia. Not Broadcom. Here’s My Top AI Chip Stock to Buy Ahead of 2027",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQkFwdkQyQmtubWVXbzFaczlmbHRPQjlHejRqazJYNm1ocXViX0NweHBFd0ZGWmJEMzdOSzF3YlpYYnE1RDJwcUF6bGZMa1VVRVhJMHNmZ1ZNTkNCNDU3VjVEV054Wm5UdzVLZVE0MnVCRTI3WFpPc1hYSmhYZ1Bpbk9DTk9IMFNmeHJfZ3dNbUJ3QTVfdmd6ZFdndHplYmxxU2tzQ2VJcUo0Tk1hRllObXZiVkRHdw?oc=5",
+   "source": "The Motley Fool",
+   "published": "2026-12-25T00:00+08:00",
+   "lang": "en",
+   "nodes": [
+    "broadcom"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "散戶狂買輝達恐陷入「價值陷阱」！Robinhood投資長稱更看好「這一股」",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40cHBGZWZPbFpLcV9pYmtwbnJpejN6QXRDSnFiLTZ1X29FZFBwNVIzc3BlNWxkM19PaTdHa09zVzZvZkZIVTFDZkthSmNfR00?oc=5",
+   "source": "鉅亨網",
+   "published": "2026-12-24T23:10+08:00",
+   "lang": "zh",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "【即時新聞】輝達(NVDA)散戶逢低狂買佔淨買入36%，法人轉向估值更便宜的美光(MU)",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN2VyekRRTFM3Rm9pOTBIMTJiLVpOazdNY3dXMXhBYU9Kb0Rpc05ERDhnSk8tdUl0dUY5OWlDdEFMV3lJeUx3WXZCMG5BN0NYUk9UakFCSXJBbC16a1I2TXJSX0lucF8teEozNm8yaFNlY0hPaGEtOUV1X29jdEdTYW5sZEtrbHNiZUdVVjdpMTg?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-12-24T23:09+08:00",
+   "lang": "zh",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "【即時新聞】輝達(NVDA)陷管理風暴！黃仁勳遭點名下台，AI巨頭遇信任危機股價仍漲逾4%",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPemxTMzRWRUgtRklyR0pKaFJQSkNYZXVmUGl5aG84dXpyVm0zSm90SVRCU0JYS0hGUjRTX2VUTGUwVG15dGVRbUFjeno4OFQxV2RQdFRkZWZ5V3F4NjNTRHJKaG1MYUdUeE5uWGY2Ul9GNDNnZk1rd3pxRnItNmNXN3hETUQyV1JqQ3YzdTVfeEM?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-12-24T23:07+08:00",
+   "lang": "zh",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "I Own Nvidia and Alphabet. Here's What It Would Take for Me to Buy Microsoft Stock in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRDRTckJRVWREM3N5TVplRGcwVU1xSER0dFNqQkNVd3RHY1ppMGJfMjl2MjZaVUZocjFtSHJibXJONXIzcWR3U2lDc1ZGQmZFbTh1U0thZW05R0Y2WW9YRjFRT3NUYml5ZzFJX0M4eVZLLWhleExVb3VMMkczeFJiNDZQSUxxLUlDRnI2RXVfWmVfdjdIQkZRcGtPQjktR0tQZG5GTC1aTmZBbVJLc0NSSDBSR05KVGZfbTBuSUxlQkREQjZaWXN2TENFX2s?oc=5",
+   "source": "The Motley Fool",
+   "published": "2026-12-24T23:04+08:00",
+   "lang": "en",
+   "nodes": [
+    "microsoft"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "AI信仰狂潮與防禦股反攻：散戶瘋抱Nvidia、美股科技版圖悄然洗牌",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX0daNXB0OTNNdk9nVmJRVjhkMTZQSGI3bl91a1NlNzc3NHdsYnZ3R3N3ZGJ0ZWNBN3BISDVJRkdNYk52NUN5R0pBY3NKMVpBTnFkZDdvTkN6WXUxeGUxemlUNjhNbElCUDNsLWFPT1hodG1YQkRIR0ZkSE1ZVWtfT0dUZjVVdk9La2ZNVVZR?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-12-24T23:00+08:00",
+   "lang": "zh",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "'Obsolete in 15 Minutes,' Says Donald Trump of NVIDIA's Blackwell Chips. The Stock Has Surged 15% in a Week as He Pushes Back on a Chip Export Bill",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNS0dmZXRRNjRTeUdnLVkzVjJ4akdGRXlycWNoZ3dLQmtvT3lRTjNVUWtOeUpGU2pIZW1iZkZaS2tFMFVSV3BIdUthSWJaNjVHcWxaeWdlRm12SnJ2MURQY2lvNEdTX1Job2ExUVRVSmNoVEhRZGd5UkMtZjJWMDNfcFhTV1V6MEZqTjJWcXVxRnVHc25ad2dFX2ppWFBmMVZHNVNHSXdDQWdhamZLTHlJTlF0SC04RUJfekNqUjl0TG5OMFh6Qk9JQ2llRFkwemNvM3ZXV3hfSXFrRzJmNTJEbjZzUzJqSEZOcWYxbi1rR1NhLVVYeEFOU2JGWE5NZjRtQzlrQTFiSnFvTTFreV9vZzBJOA?oc=5",
+   "source": "24/7 Wall St.",
+   "published": "2026-12-24T22:53+08:00",
+   "lang": "en",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "散戶把NVIDIA當信仰狂買底，專業機構卻調降曝險、押注Micron—AI熱潮是機會還是陷阱？",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZkJXSFhDaG44aXBGYTBvR1psQ1EtMkU4dFZ3U3RvbEhzSXdySndIdk1PN0xtSnJrbUlCY3BEVVNBcUp1em1sMmQzSVFndG9yamFEbjRfNV9MZGRCUHF4eFByWlRJWlRjYTZfX0JSakpDWDF1R1pEbTBHT0lOODc5eGJVU1lueVhpUHZBdml3?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-12-24T22:38+08:00",
+   "lang": "zh",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "$250 Billion NVIDIA Chips Splurge: Will SpaceX's High-Stakes Computing Power Investment Pay Off?",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sdTlNaWloUlRkekRKZ3M1bV9IVkFPSGtkMXRuTFU5bzJoZEQ5MHphWEwxcmZoV20yVjh0Nzk4QWgtNWRvc3o1UzF4S2YxRFhrVUNZ?oc=5",
+   "source": "36Kr",
+   "published": "2026-12-24T22:12+08:00",
+   "lang": "en",
+   "nodes": [
+    "spacex"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "AI狂潮下的信任危機：從Nvidia到Google、Palo Alto，科技股能撐過「算力與監管」雙重壓力嗎？",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLTlKSkQ0QklpZmZpOE1XZ08zU1RlM0tWOXNEMHY2LTc1aXl0MjE1Z2JUeDZkYndCMmg4ak9wVzZkU21qbEZKaWpnSWZKZjdYTy1MRTZGSGpoVndaelNENktHNjUtUEVvalBZWW9QZ2RnYmYxT3FwM0VHclFMOG9objNWMHE2ZVFmNi1TSjVB?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-12-24T22:00+08:00",
+   "lang": "zh",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "輝達治理被降評股價一天收復：SpaceX傳聞撐訂單，集中風險誰付帳",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvcHFUZzlyUGltbzhmYkkwaEMtLUJYR09pTXQxcVZhbDQ0djJEb2JVVVMxRDVYM2I0bnd5MHdGdnJfOGd5NVdVNWxoUzJFazg1eGQ0aU9YZTBVbmRZVWfSAWNBVV95cUxNNHZpNE9kY3ZDN3hiTEtSdzZIWjQyd1Zxek85UUFMeTdwQzF6VE5aX0tKaG5YeW9UdEZReEdnMzdteE8wTnpqbUhlV01pMGhsS3huMGNMYmNPX0dERkROM0tDRUU?oc=5",
+   "source": "vocus.cc",
+   "published": "2026-12-24T20:48+08:00",
+   "lang": "zh",
+   "nodes": [
+    "spacex"
+   ],
+   "is_new": true
+  },
+  {
+   "title": "【即時新聞】輝達(NVDA)遭標普降評逆勢跌，中美延長貿易休戰帶動美股期指上漲150點",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSWl5TzRnMUZlUXFqMFdOVEZRWkM1T3RrOFhIdTU1MjdvWUF1REZMclExUnJFQlM5UE0yYy1MRUs2bkgtS3dIemQtVnJDLUszVGwyUFh0aDBrbzVGN19xWlhPZWFHT3hXQlVHOXUzUG1ndG14QTFxaEZWV05lOE52UzhRX2Vjbm1OTlR3cVVabHI?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-12-24T20:07+08:00",
+   "lang": "zh",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "Could a $10,000 Investment in Nvidia Set You Up for Life?",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUWVTWnp6dEVJSk9OZm05Rk5hNGFhNjlaajVWTE5yM0hKNEVCb1ozek90MURZTldKaVdsX2lFMFRQSERHazhmVUhoWHB2UUo3bEVjN3VYZjBNY0c5YlVsVVBsREM0N2xJNVI1OXBoQ3lQSWZUSm1uek8zS1l5ekhOZU5ScFo0ZlN6Vi04cjRPRVE3X3YyOGdfTVJ5TQ?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-24T18:26+08:00",
+   "lang": "en",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "【即時新聞】輝達(NVDA)擊敗投資人訴訟！法院裁定無須揭露與川普政府協議-川爺講美股",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQnVnNlYzWEZHQWdSNmVPR3liWjN1SEtoUXltbER6Y0NIQ0VRWUl1eG4ydTdqc1ZmOXNscHkzNHdaTnJvaEotbG9mSi1HTGRuVk9DZWNjbWhhZUhMRFlmVVBXcEJFdi1TLVNuMk5PMUZzYlprSkMwUDJrQVRVVzJOcVJCNA?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-12-24T15:56+08:00",
+   "lang": "zh",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "Could Nvidia Stock Really Fall to $62 a Share?",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oQmZKa1BSc2pHb1F4WTY0QXpaUmlMaEI0NXVodUkwSDB0bnhmSlpCaFFHMF9JMk0wdU53YVlnMlZ2XzNRbXNrNHRwU2VvOGdZdlJheGF1aVdlY3BGTjN2Tzh1VTBySlItSkhybkZhS3ZRamlHWDBmMEhBbw?oc=5",
+   "source": "Nasdaq",
+   "published": "2026-12-24T15:37+08:00",
+   "lang": "en",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "Trump's Nvidia stake grew to as much as $62M, Washington Post reports",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeTgxWkFIYUhFRGdYQVBmbEcydTBsS3F5ZU9RaE5Dc2RQRUU5R21OODFQdjVJZklmeGwzZU1lLTQtMXExSDVGX09DVDBQNV9IaUgwdy03LWlSbm9xRXp3LUpLTkVyeXl1OTRGZXIxdWxFb250V3dQbTV6NHJwbU1NVHJtQlVSX2pIdWdSMkFxU1BPWHYzSklDajcxVzlNZGJ1QzFZdTRHSnBrbk9OOUU4?oc=5",
+   "source": "Tulsa World",
+   "published": "2026-12-24T15:30+08:00",
+   "lang": "en",
+   "nodes": [],
+   "is_new": true
+  },
+  {
+   "title": "法院裁定震撼一擊！投資人調閱Nvidia涉「川普分潤」合約請求遭駁回",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObU9SYVZHV05oeUNFbndwZzU1UFFQRFhDSnhjQmM3WFMyTzlfSlZvdG5PRTRjR29HcWUxa21na2JvNTRrM2MtOWN4N2N4dlpPb0R5b2t4VUJDaGtCYTRmNVJXbXdJazJiLWxUWlplT1cwVWNvMG4tRnVFOHdjQV9vZVlWNW1KNkU3ZzI1QlRB?oc=5",
+   "source": "CMoney投資網誌",
+   "published": "2026-12-24T14:47+08:00",
    "lang": "zh",
    "nodes": [],
    "is_new": true
   }
  ],
  "errors": [],
- "updated_at": "2026-12-14T21:50:39+08:00"
+ "updated_at": "2026-12-28T13:57:50+08:00"
 }
